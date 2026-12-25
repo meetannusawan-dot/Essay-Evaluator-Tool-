@@ -1,0 +1,5 @@
+factor,essays,qwk_tool_vs_teachers,exact_matches,within_1,mean_teachers,mean_tool,target_qwk,qwk_human_vs_human
+follow,6,0.0,2,3,4.0,3.83,0.7,not available (compiled scores only)
+factual,6,0.0,1,4,3.83,5.0,0.7,not available (compiled scores only)
+creativity,6,0.2,2,6,3.5,3.17,0.7,not available (compiled scores only)
+novelty,6,0.19,1,2,3.5,2.0,0.7,not available (compiled scores only)

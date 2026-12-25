@@ -1,0 +1,5 @@
+factor,essays,qwk_tool_vs_teachers,exact_match,within_1,note
+follow,12,0.04,8%,,Week 3 grader (letter grades, strict word-count penalty)
+factual,12,-0.06,58%,,Week 3 grader
+creativity,12,-0.01,0%,,Week 3 grader (strict pass/fail: 13 of 15 essays got F)
+novelty,12,0.35,,100%,Week 3 grader (best factor)

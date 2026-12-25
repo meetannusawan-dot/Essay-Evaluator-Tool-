@@ -303,11 +303,13 @@ const MIN_WORDS = 150;          // abstain if shorter
 const SPREAD_ABSTAIN = 2;       // abstain on a factor if the 3 runs differ by 2+ points
 
 // Accuracy badge numbers, copied from results/agreement.csv after evaluation.
+// Track record against the teachers' scores. Source: results/agreement_v1.0.csv
+// (first run, rubric v1.0, 6 essays). Update these after each full run.
 const ACCURACY = {
-  follow:     {qwk: null, n: 0},
-  factual:    {qwk: null, n: 0},
-  creativity: {qwk: null, n: 0},
-  novelty:    {qwk: null, n: 0}
+  follow:     {qwk: 0.00, n: 6, exact: 2, version: "v1.0"},
+  factual:    {qwk: 0.00, n: 6, exact: 1, version: "v1.0"},
+  creativity: {qwk: 0.20, n: 6, exact: 2, version: "v1.0"},
+  novelty:    {qwk: 0.19, n: 6, exact: 1, version: "v1.0"}
 };
 
 const QUESTIONS = {
@@ -549,8 +551,13 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
     if (f.key === "factual" && checkedScore !== null) score = Math.min(score, checkedScore);
     const spread = Math.max(...scores) - Math.min(...scores);
     const pick = runs.find(r => Math.round(+r.score) === median(scores)) || runs[0];
-    const evidence = [...new Set(runs.flatMap(r => r.evidence || []))].slice(0, 4)
+    const evidence = [...new Set(runs.flatMap(r => r.evidence || []))].slice(0, 6)
       .map(q => ({quote: q, real: quoteIsReal(q, essay), at: findQuote(q, essay)}));
+    // drop a quote that sits inside a longer quote already shown (the three runs often quote the same sentence)
+    for (let i = evidence.length - 1; i >= 0; i--) {
+      const e = evidence[i];
+      if (e.at && evidence.some((o, j) => j !== i && o.at && o.at[0] <= e.at[0] && o.at[1] >= e.at[1] && (o.at[1] - o.at[0] > e.at[1] - e.at[0] || j < i))) evidence.splice(i, 1);
+    }
     const verified = evidence.filter(e => e.real).length;
     let confidence = spread === 0 && verified ? "High" : spread <= 1 ? "Medium" : "Low";
     if (f.key === "factual" && factsUnchecked && confidence === "High") confidence = "Medium";   // the web check didn't run
@@ -593,7 +600,8 @@ async function verifyCounterfactual(qid, essay, essayId, key, fac) {
 const colour = key => `var(--hl-${key})`;
 const accuracyLine = key => {
   const a = ACCURACY[key];
-  return a.qwk === null ? "Not yet checked against teachers" : `Agrees with teachers at QWK ${a.qwk.toFixed(2)} (${a.n} essays, target 0.70)`;
+  return a.qwk === null ? "Not yet checked against teachers"
+    : `QWK ${a.qwk.toFixed(2)} against teachers, same mark on ${a.exact} of ${a.n} essays (rubric ${a.version}; target 0.70)`;
 };
 const rigourLine = fac =>
   `${fac.scores.filter(s => s === fac.score).length} of ${fac.scores.length} markings gave ${fac.score}; ${fac.verified} of ${fac.evidence.length} quotes found in the essay`;

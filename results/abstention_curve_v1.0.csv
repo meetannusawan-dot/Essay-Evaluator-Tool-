@@ -1,0 +1,4 @@
+hand_back_rule,handed_back,marks_total,kept,kept_exact_match,kept_within_1
+spread >= 1,10,24,14,5,12
+spread >= 2,5,24,19,6,14
+spread >= 3,0,24,24,6,15
