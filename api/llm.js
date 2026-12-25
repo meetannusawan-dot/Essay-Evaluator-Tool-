@@ -27,11 +27,16 @@ async function callGemini(prompt, json, search) {
   const body = {contents: [{role: "user", parts: [{text: prompt}]}], generationConfig: {temperature: 0.3}};
   if (search) body.tools = [{google_search: {}}];                         // web search for fact checks
   else if (json) body.generationConfig.responseMimeType = "application/json";
+  // Newer Gemini models "think" before answering; keep that short so a marking run finishes in time.
+  body.generationConfig.thinkingConfig = {thinkingLevel: "low"};
   let lastError = "No Gemini model available";
   for (const model of [...new Set(GEMINI_MODELS)]) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+    const send = () => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
       {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body)});
-    const data = await r.json();
+    let r = await send(), data = await r.json();
+    if (!r.ok && /thinking/i.test(data.error?.message || "")) {             // model doesn't take this setting
+      delete body.generationConfig.thinkingConfig; r = await send(); data = await r.json();
+    }
     if (r.ok) {
       const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
       return {text, model, searched: !!search};

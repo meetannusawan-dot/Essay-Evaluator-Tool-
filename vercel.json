@@ -2,5 +2,5 @@
   "framework": null,
   "buildCommand": "",
   "outputDirectory": "public",
-  "functions": { "api/llm.js": { "maxDuration": 60 } }
+  "functions": { "api/llm.js": { "maxDuration": 300 } }
 }
