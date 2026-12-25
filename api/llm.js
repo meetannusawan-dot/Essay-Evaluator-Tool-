@@ -34,13 +34,19 @@ async function callGemini(prompt, json, search) {
   body.generationConfig.thinkingConfig = {thinkingLevel: "low"};
   let lastError = "No Gemini model available";
   for (const model of [...new Set(GEMINI_MODELS)]) {
-    const send = () => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-      {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body)});
+    // Give each model at most 45 seconds; if it's slower than that, move on to the next (faster) model
+    const send = async () => {
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+          {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body), signal: AbortSignal.timeout(45000)});
+        return r;
+      } catch (e) { return {ok: false, status: 503, json: async () => ({error: {message: `${model} took too long (try again later)`}})}; }
+    };
     let r = await send(), data = await r.json();
     if (!r.ok && /thinking/i.test(data.error?.message || "")) {             // model doesn't take this setting
       delete body.generationConfig.thinkingConfig; r = await send(); data = await r.json();
     }
-    for (const wait of [2000, 5000]) {                                      // busy: wait and retry twice
+    for (const wait of [2000]) {                                            // busy: wait and retry once
       if (r.ok || !busy(r.status, data.error?.message)) break;
       await sleep(wait); r = await send(); data = await r.json();
     }
