@@ -3,7 +3,7 @@
 //
 //   PROVIDER          "gemini" (default, free key from aistudio.google.com) or "anthropic"
 //   GEMINI_API_KEY    your Google AI Studio key        (if PROVIDER=gemini)
-//   GEMINI_MODEL      default "gemini-2.5-flash"
+//   GEMINI_MODEL      default "gemini-3.5-flash"
 //   ANTHROPIC_API_KEY your Anthropic key               (if PROVIDER=anthropic)
 //   ANTHROPIC_MODEL   default "claude-sonnet-5-5"
 
@@ -17,19 +17,29 @@ function extractJSON(text) {
   return JSON.parse(clean.slice(start, end + 1));
 }
 
+// Google retires models from time to time, so try the newest first and fall back if one is gone.
+const GEMINI_MODELS = [process.env.GEMINI_MODEL, "gemini-3.5-flash", "gemini-3.5-flash-lite"].filter(Boolean);
+const gone = (status, msg) => status === 404 || /no longer available|not found|not supported/i.test(msg || "");
+
 async function callGemini(prompt, json, search) {
   const key = (process.env.GEMINI_API_KEY || "").trim().replace(/^["']|["']$/g, "");
   if (!key) throw new Error("GEMINI_API_KEY is not set on the server.");
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
   const body = {contents: [{role: "user", parts: [{text: prompt}]}], generationConfig: {temperature: 0.3}};
   if (search) body.tools = [{google_search: {}}];                         // web search for fact checks
   else if (json) body.generationConfig.responseMimeType = "application/json";
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-    {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body)});
-  const data = await r.json();
-  if (!r.ok) throw new Error(data.error?.message || `Gemini error ${r.status}`);
-  const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
-  return {text, model, searched: !!search};
+  let lastError = "No Gemini model available";
+  for (const model of [...new Set(GEMINI_MODELS)]) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+      {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body)});
+    const data = await r.json();
+    if (r.ok) {
+      const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
+      return {text, model, searched: !!search};
+    }
+    lastError = data.error?.message || `Gemini error ${r.status}`;
+    if (!gone(r.status, lastError)) break;                                  // a real error, not a retired model
+  }
+  throw new Error(lastError);
 }
 
 async function callAnthropic(prompt, json, search) {
@@ -70,7 +80,7 @@ export default async function handler(req, res) {
       const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1", {headers: {"x-goog-api-key": key}});
       google = r.ok ? "key accepted" : `rejected: ${(await r.json()).error?.message || r.status}`;
     }
-    return res.status(200).json({provider: PROVIDER, model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+    return res.status(200).json({provider: PROVIDER, models_tried_in_order: [...new Set(GEMINI_MODELS)],
       key_set: !!key, key_starts_with: key.slice(0, 4), key_length: key.length, google});
   }
   if (req.method !== "POST") return res.status(405).json({error: "Use POST"});
