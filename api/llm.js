@@ -1,0 +1,75 @@
+// Server function: the only place that talks to the AI model.
+// The API key lives in an environment variable, so teachers never see it.
+//
+//   PROVIDER          "gemini" (default, free key from aistudio.google.com) or "anthropic"
+//   GEMINI_API_KEY    your Google AI Studio key        (if PROVIDER=gemini)
+//   GEMINI_MODEL      default "gemini-2.5-flash"
+//   ANTHROPIC_API_KEY your Anthropic key               (if PROVIDER=anthropic)
+//   ANTHROPIC_MODEL   default "claude-sonnet-5-5"
+
+const PROVIDER = (process.env.PROVIDER || "gemini").toLowerCase();
+
+// Pull a JSON object out of the model's reply (it sometimes wraps it in ``` fences)
+function extractJSON(text) {
+  const clean = text.replace(/```json|```/g, "");
+  const start = clean.indexOf("{"), end = clean.lastIndexOf("}");
+  if (start === -1 || end === -1) throw new Error("The model didn't return JSON.");
+  return JSON.parse(clean.slice(start, end + 1));
+}
+
+async function callGemini(prompt, json, search) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is not set on the server.");
+  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const body = {contents: [{role: "user", parts: [{text: prompt}]}], generationConfig: {temperature: 0.3}};
+  if (search) body.tools = [{google_search: {}}];                         // web search for fact checks
+  else if (json) body.generationConfig.responseMimeType = "application/json";
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
+    {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error?.message || `Gemini error ${r.status}`);
+  const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
+  return {text, model, searched: !!search};
+}
+
+async function callAnthropic(prompt, json, search) {
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) throw new Error("ANTHROPIC_API_KEY is not set on the server.");
+  const model = process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
+  const body = {model, max_tokens: 4000, temperature: 0.3, messages: [{role: "user", content: prompt}]};
+  if (search) body.tools = [{type: "web_search_20250305", name: "web_search", max_uses: 3}];
+  const send = b => fetch("https://api.anthropic.com/v1/messages", {method: "POST",
+    headers: {"Content-Type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01"}, body: JSON.stringify(b)});
+  let r = await send(body), data = await r.json(), searched = !!search;
+  if (!r.ok && search) {                       // if web search isn't available, answer without it
+    delete body.tools; searched = false;
+    r = await send(body); data = await r.json();
+  }
+  if (!r.ok) throw new Error(data.error?.message || `Anthropic error ${r.status}`);
+  const text = (data.content || []).filter(b => b.type === "text").map(b => b.text).join("");
+  return {text, model, searched};
+}
+
+// PROVIDER=mock gives fake answers, for testing the page without a key
+function mockReply(prompt, json) {
+  if (!json) return {text: prompt.split('"""')[1] || "essay", model: "mock", searched: false};
+  if (prompt.startsWith("Check each factual claim")) return {text: '{"claims":[{"claim":"x","verdict":"correct","reason":"mock","url":""}]}', model: "mock", searched: true};
+  const essay = prompt.split('"""')[1] || "";
+  const quote = essay.trim().split(/\s+/).slice(0, 12).join(" ");
+  const f = s => ({score: s, evidence: [quote], reasoning: "Mock reasoning.", counterfactual: "Add one specific example.", checks: [], claims: [{claim: "ChatGPT exists", type: "checkable", verdict: "correct"}]});
+  const n = 3 + Math.floor(Math.random() * 2);
+  return {text: JSON.stringify({language: "en", injection: false, follow: f(4), factual: f(5), creativity: f(n), novelty: f(3)}), model: "mock", searched: false};
+}
+
+export default async function handler(req, res) {
+  if (req.method !== "POST") return res.status(405).json({error: "Use POST"});
+  try {
+    const {prompt, json = false, search = false} = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
+    if (!prompt || prompt.length > 60000) return res.status(400).json({error: "Missing or too long prompt"});
+    const out = PROVIDER === "mock" ? mockReply(prompt, json) : PROVIDER === "anthropic" ? await callAnthropic(prompt, json, search) : await callGemini(prompt, json, search);
+    if (json) out.json = extractJSON(out.text);
+    res.status(200).json(out);
+  } catch (e) {
+    res.status(500).json({error: String(e.message || e)});
+  }
+}
