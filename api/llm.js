@@ -20,6 +20,9 @@ function extractJSON(text) {
 // Google retires models from time to time, so try the newest first and fall back if one is gone.
 const GEMINI_MODELS = [process.env.GEMINI_MODEL, "gemini-3.5-flash", "gemini-3.5-flash-lite"].filter(Boolean);
 const gone = (status, msg) => status === 404 || /no longer available|not found|not supported/i.test(msg || "");
+// Busy or rate-limited: worth waiting a moment and trying again, then trying the next model
+const busy = (status, msg) => status === 429 || status === 503 || /high demand|overloaded|unavailable|try again later|resource.?exhausted/i.test(msg || "");
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function callGemini(prompt, json, search) {
   const key = (process.env.GEMINI_API_KEY || "").trim().replace(/^["']|["']$/g, "");
@@ -37,12 +40,16 @@ async function callGemini(prompt, json, search) {
     if (!r.ok && /thinking/i.test(data.error?.message || "")) {             // model doesn't take this setting
       delete body.generationConfig.thinkingConfig; r = await send(); data = await r.json();
     }
+    for (const wait of [2000, 5000]) {                                      // busy: wait and retry twice
+      if (r.ok || !busy(r.status, data.error?.message)) break;
+      await sleep(wait); r = await send(); data = await r.json();
+    }
     if (r.ok) {
       const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
       return {text, model, searched: !!search};
     }
     lastError = data.error?.message || `Gemini error ${r.status}`;
-    if (!gone(r.status, lastError)) break;                                  // a real error, not a retired model
+    if (!gone(r.status, lastError) && !busy(r.status, lastError)) break;    // a real error: stop. Retired or busy: next model
   }
   throw new Error(lastError);
 }
