@@ -151,7 +151,7 @@ textarea{caret-color:var(--pen)}
         <button id="edit" class="link" hidden>Edit essay</button>
         <button id="go" class="btn">Mark this essay</button>
       </div>
-      <p class="sample-note" id="sample-note">A sample essay is already filled in. Marking takes about a minute, because the essay is marked three separate times and the results are compared.</p>
+      <p class="sample-note" id="sample-note">A sample essay is already filled in. Marking takes about a minute: the essay is marked three separate times at once, the results are compared, then its facts are checked online.</p>
     </div>
 
     <aside id="sheet" class="sheet" aria-live="polite" aria-label="Marking sheet"></aside>
@@ -492,11 +492,11 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
   if (INJECTION.test(essay)) { result.abstain = "The essay contains instructions aimed at the grader (possible prompt injection). A teacher should read it."; return result; }
 
   // Three independent runs
-  for (let r = 0; r < RUNS; r++) {
-    onStep(`Scoring run ${r + 1} of ${RUNS}…`);
-    const out = await askJSON(scoringPrompt(qid, essay, essayId));
-    audit.runs.push(out);
-  }
+  // All three runs at the same time (they don't depend on each other), so marking takes one run's time, not three.
+  let done = 0;
+  onStep(`Marking the essay three times at once (0 of ${RUNS} done)…`);
+  audit.runs = await Promise.all(Array.from({length: RUNS}, () =>
+    askJSON(scoringPrompt(qid, essay, essayId)).then(out => { onStep(`Marking the essay three times at once (${++done} of ${RUNS} done)…`); return out; })));
   // Abstain rule 3: model flags injection or a non-English essay
   audit.abstain_rules_checked.push("model flagged injection or non-English text");
   if (audit.runs.filter(r => r.injection).length >= 2) { result.abstain = "Two of three runs found instructions aimed at the grader inside the essay. A teacher should read it."; return result; }
@@ -767,7 +767,7 @@ addEventListener("hashchange", showView); showView();
 $("go").addEventListener("click", async () => {
   const b = $("go"), essay = $("essay").hidden ? (last?.essay || "") : $("essay").value;
   b.disabled = true; b.innerHTML = `<span class="spin" aria-hidden="true"></span>Marking…`;
-  $("sheet").innerHTML = `<div class="sheet-in progress"><span class="spin" aria-hidden="true"></span><div><span id="prog">Starting…</span><small>Each essay is marked three times, then its facts are checked online. This takes about a minute.</small></div></div>`;
+  $("sheet").innerHTML = `<div class="sheet-in progress"><span class="spin" aria-hidden="true"></span><div><span id="prog">Starting…</span><small>The three markings run at the same time, then its facts are checked online. This takes about a minute.</small></div></div>`;
   try {
     last = await scoreEssay($("q").value, essay, "", s => { $("prog").textContent = s; });
     last.essay = essay; last.question = $("q").value; focused = null; render(last);
@@ -797,12 +797,21 @@ $("go-batch").addEventListener("click", async () => {
   const list = parseBatch($("batch").value); batchResults = [];
   if (!list.length) { $("bstatus").textContent = "No essays found. Start each one with a line like E1 Q2."; return; }
   $("go-batch").disabled = true;
-  for (const [i, e] of list.entries()) {
-    try {
-      const res = await scoreEssay(e.q, e.text, e.id, s => $("bstatus").textContent = `${e.id} (${i + 1} of ${list.length}): ${s}`);
-      batchResults.push({...e, res}); drawBatch();
-    } catch (err) { $("bstatus").textContent = `Stopped at ${e.id}: ${err.message || err}`; break; }
-  }
+  // Mark 3 essays at a time; results keep the class order
+  const PARALLEL = 3; let next = 0, failed = null; const out = new Array(list.length);
+  const worker = async () => {
+    while (next < list.length && !failed) {
+      const i = next++, e = list[i];
+      try {
+        out[i] = {...e, res: await scoreEssay(e.q, e.text, e.id, () => {})};
+        batchResults = out.filter(Boolean); drawBatch();
+        $("bstatus").textContent = `Marked ${batchResults.length} of ${list.length} essays…`;
+      } catch (err) { failed = `Stopped at ${e.id}: ${err.message || err}`; }
+    }
+  };
+  $("bstatus").textContent = `Marking ${list.length} essays, ${PARALLEL} at a time…`;
+  await Promise.all(Array.from({length: PARALLEL}, worker));
+  if (failed) $("bstatus").textContent = failed + ` (${batchResults.length} marked; press Mark all essays to try again)`;
   $("go-batch").disabled = false; $("export-batch").disabled = !batchResults.length; $("cf-study").disabled = !batchResults.length;
   if (batchResults.length === list.length) $("bstatus").textContent = `Marked all ${list.length} essays.`;
 });
