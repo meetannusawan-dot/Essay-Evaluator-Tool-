@@ -1,0 +1,3072 @@
+[
+  {
+    "id": "E1",
+    "q": "Q1",
+    "text": "I have been a user of AI chat bots and image generation for the past 4-5 years and while I have never gone for a deep dive into how these systems work I do have limited knowledge of the key things involved.\n\nI have realised the potential of AI as of right now and in the future, it is used everywhere whether students, engineers, mathematicians and even the military. According to my knowledge, python is the main knowledge used for AI and machine learning systems, while I have tried multiple times to learn it I have not reached very far; I have made only a few simple programs like calculators and stuff. Furthermore, I know that AI basically aims to mimic or replicate human intelligence and the aim is achieved by constantly feeding data to a neural network to tune weights in the process of machine learning. I ain’t very sure but I think that these weights are parameters which hold numerical values for the tuning of the AI.\n\nFor what I do not know, I honestly am not aware of what to write in this part as there must be a lot of things I am not aware about. Though, I have always wondered how chat gpt identifies the things in an image and what exactly happens in a neural network, what exactly is a neuron in a neural network and why are GPUs and RAM required by these major corporations to an extent that a global shortage is a result. And one of the reasons of joining STEMX is to try to find an answer to some of these questions When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling. At one end I am quite frankly scared, I have always been a high achiever and have tried to excel in everything and every task that I do but still there isn’t any certainty for the future, whether I will get a job or not, whether the economy and job market will stay intact due to ai and sooner or later robots. These all are the questions which constantly come to my mind.\n\nHowever at the same time I am quite hopeful, ever since AI became accessible I have been able to do much more, participate in events and competitions which I wouldn’t have had otherwise. And AI has become sort of a personal tutor for me, during my CIEs or just in general when I find something hard to understand I resort to it and it explains the concept really well. This is a reason I am quite hopeful that while AI might shut some doors it will open plenty of others for the ones willing to try new things.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q1",
+        "essay_id": "E1",
+        "started": "Sat Dec 26 2026 02:35:58 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 470,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) readiness for the future",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have realised the potential of AI as of right now and in the future, it is used everywhere",
+                "For what I do not know, I honestly am not aware of what to write in this part",
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response"
+              ],
+              "reasoning": "The essay addresses all three parts of the prompt: what the student knows about AI (python, neural networks, weights), what they don't know (image recognition details, hardware shortages), and how it makes them feel about the future (bittersweet, scared yet hopeful). Word count is 470 words, which is between 400 and 700, so no length penalty applies.",
+              "score": 5,
+              "counterfactual": "The essay is already at 5 as every part of the question is answered in depth."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "python is the main knowledge used for AI and machine learning systems",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "neural network to tune weights in the process of machine learning",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "global shortage of GPUs and RAM",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "python is the main knowledge used for AI and machine learning systems, while I have tried multiple times",
+                "fed data to a neural network to tune weights in the process of machine learning",
+                "why are GPUs and RAM required by these major corporations to an extent that a global shortage is a result"
+              ],
+              "reasoning": "All checkable technical claims regarding Python, neural networks, weights, and GPU/RAM shortages are correct.",
+              "score": 5,
+              "counterfactual": "Already at 5."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI as a personal tutor during CIEs and competitions as a direct empowering tool",
+                "Connecting the anxiety of a high achiever to the uncertainty of future job security and the economy"
+              ],
+              "evidence": [
+                "ever since AI became accessible I have been able to do much more, participate in events and competitions",
+                "I have always been a high achiever and have tried to excel in everything and every task that I do but still there isn’t any certainty"
+              ],
+              "reasoning": "The essay provides a competent, personalized perspective with specific angles (personal tutoring during exams, high achiever anxiety), fitting a solid 3.",
+              "score": 3,
+              "counterfactual": "To move to 4, the student could introduce a novel perspective or angle on the societal or ethical implications of AI beyond standard personal tutor and job anxiety tropes."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Knows basic AI concepts like Python and neural network weights",
+                  "shared_with": [
+                    "E7",
+                    "M1"
+                  ]
+                },
+                {
+                  "idea": "Wonders about GPU shortages and how neural networks actually function",
+                  "shared_with": [
+                    "E4",
+                    "E7"
+                  ]
+                },
+                {
+                  "idea": "Bittersweet feeling of being scared about jobs but hopeful due to personal tutoring benefits",
+                  "shared_with": [
+                    "E4",
+                    "E7"
+                  ]
+                }
+              ],
+              "central_idea": "The bittersweet tension between high-achiever anxiety about job security and hopefulness driven by AI acting as a personal tutor.",
+              "evidence": [
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response"
+              ],
+              "reasoning": "The ideas of being scared for jobs while finding AI useful as a tutor/tool are shared across essays E4 and E7. The central idea and main points are common.",
+              "score": 1,
+              "counterfactual": "To move to 2, the essay would need to include a distinctly unique personal twist on these common themes that isn't found in other essays."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how I feel about my readiness for the future answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have realised the potential of AI as of right now and in the future, it is used everywhere"
+              ],
+              "reasoning": "The student answers all three parts of the prompt: what they know about AI (Python, neural networks, weights), what they don't know (image recognition details, hardware shortages), and how they feel about the future (bittersweet, scared yet hopeful). The word count is 470 words, which falls into the 400-700 range, so no length penalty applies. Every part is addressed in good depth.",
+              "score": 5,
+              "counterfactual": "The essay already answers all parts thoroughly within the acceptable word range, so no change is needed for a 5."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "python is the main knowledge used for AI and machine learning systems",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "AI aims to mimic or replicate human intelligence and the aim is achieved by constantly feeding data to a neural network to tune weights",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "According to my knowledge, python is the main knowledge used for AI and machine learning systems"
+              ],
+              "reasoning": "All checkable claims regarding Python, neural networks, and weight tuning are factually correct. There are no false or invented technical claims.",
+              "score": 5,
+              "counterfactual": "The essay is already factually correct, so no adjustments are necessary."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Viewing AI as a bittersweet double-edged sword that acts both as a source of job anxiety for a high achiever and as a personalized tutor for exams."
+              ],
+              "evidence": [
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling."
+              ],
+              "reasoning": "The essay goes beyond generic statements by connecting the psychological pressure of a high achiever facing job uncertainty with the practical utility of AI as a personal tutor during CIE exams. This provides a personal and specific touch well beyond a typical competent essay.",
+              "score": 4,
+              "counterfactual": "To reach a 5, the student would need to include multiple truly unique analogies or insights that extend beyond standard student perspectives on job fears and tutoring."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI as a personal tutor for exam preparation (CIEs)",
+                  "shared_with": [
+                    "E7"
+                  ]
+                },
+                {
+                  "idea": "Anxiety about future job prospects despite being a high achiever",
+                  "shared_with": [
+                    "E4",
+                    "E7",
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "Having a bittersweet feeling of being scared about the future job market while remaining hopeful because AI acts as a personal tutor.",
+              "evidence": [
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling."
+              ],
+              "reasoning": "The central idea of a bittersweet reaction combining fear of job loss with hopefulness/utility is shared across other essays (like E4 and E7). The specific mention of Python programming attempts and hardware shortages overlaps with E10 and M1, making the ideas largely shared with other essays.",
+              "score": 2,
+              "counterfactual": "To increase the novelty score, the essay would need to introduce a truly unique central argument not found in E4, E7, E10, or M1, such as a specific novel application or completely distinct philosophical perspective on AI."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how I feel about my readiness for the future answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have realised the potential of AI as of right now and in the future, it is used everywhere"
+              ],
+              "reasoning": "The essay explicitly addresses what the student knows about AI, what they do not know, and their feelings of readiness regarding the future, fulfilling all parts of the prompt in good depth. The word count is 470, which falls within the 400-700 range, so no length penalty applies.",
+              "score": 5,
+              "counterfactual": "The essay already answers all parts thoroughly within the allowed length range."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "python is the main knowledge used for AI and machine learning systems",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "AI basically aims to mimic or replicate human intelligence and the aim is achieved by constantly feeding data to a neural network to tune weights",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "GPUs and RAM required by these major corporations to an extent that a global shortage is a result",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "python is the main knowledge used for AI and machine learning systems, while I have tried multiple times to learn it"
+              ],
+              "reasoning": "All checkable technical claims regarding Python, neural networks, weights, and GPU shortages are factually correct.",
+              "score": 5,
+              "counterfactual": "The essay is already fully factually correct."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Viewing the emotional response to AI as 'bittersweet' due to a personal identity tied to being a high achiever facing future uncertainty."
+              ],
+              "evidence": [
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling."
+              ],
+              "reasoning": "The essay presents familiar ideas about AI capabilities and job fears, but includes a specific personal angle regarding the psychological impact on a high-achieving student.",
+              "score": 3,
+              "counterfactual": "To reach a 4, the essay would need to include an additional distinct angle, such as exploring the societal or ethical implications beyond personal academic use and job anxiety."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI as a personal tutor for exam preparation (CIEs)",
+                  "shared_with": [
+                    "E7"
+                  ]
+                },
+                {
+                  "idea": "Wondering about hardware requirements and GPU shortages",
+                  "shared_with": []
+                },
+                {
+                  "idea": "Anxiety about job market uncertainty despite being a high achiever",
+                  "shared_with": [
+                    "E7",
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "Experiencing a bittersweet mix of fear and hope regarding future readiness and AI's dual impact on jobs and learning.",
+              "evidence": [
+                "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling."
+              ],
+              "reasoning": "The central idea of bittersweet feelings and fears about the job market is shared with E7 and M1, but wondering specifically about hardware/GPU shortages is a unique main idea among the comparison group.",
+              "score": 3,
+              "counterfactual": "To reach a 4, another main idea besides the GPU question would need to be entirely unique compared to the other essays."
+            }
+          }
+        ],
+        "fact_check": {
+          "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. "
+        },
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:39:05 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I have realised the potential of AI as of right now and in the future, it is used everywhere",
+              "real": true,
+              "at": [
+                208,
+                300
+              ]
+            },
+            {
+              "quote": "For what I do not know, I honestly am not aware of what to write in this part",
+              "real": true,
+              "at": [
+                934,
+                1011
+              ]
+            },
+            {
+              "quote": "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response",
+              "real": true,
+              "at": [
+                1442,
+                1569
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "The essay addresses all three parts of the prompt: what the student knows about AI (python, neural networks, weights), what they don't know (image recognition details, hardware shortages), and how it makes them feel about the future (bittersweet, scared yet hopeful). Word count is 470 words, which is between 400 and 700, so no length penalty applies.",
+          "counterfactual": "The essay is already at 5 as every part of the question is answered in depth.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) what I know",
+                "pass": true
+              },
+              {
+                "check": "part (b) what I don't know",
+                "pass": true
+              },
+              {
+                "check": "part (c) readiness for the future",
+                "pass": true
+              }
+            ],
+            "evidence": [
+              "I have realised the potential of AI as of right now and in the future, it is used everywhere",
+              "For what I do not know, I honestly am not aware of what to write in this part",
+              "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response"
+            ],
+            "reasoning": "The essay addresses all three parts of the prompt: what the student knows about AI (python, neural networks, weights), what they don't know (image recognition details, hardware shortages), and how it makes them feel about the future (bittersweet, scared yet hopeful). Word count is 470 words, which is between 400 and 700, so no length penalty applies.",
+            "score": 5,
+            "counterfactual": "The essay is already at 5 as every part of the question is answered in depth."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "python is the main knowledge used for AI and machine learning systems, while I have tried multiple times",
+              "real": true,
+              "at": [
+                395,
+                499
+              ]
+            },
+            {
+              "quote": "fed data to a neural network to tune weights in the process of machine learning",
+              "real": false,
+              "at": null
+            },
+            {
+              "quote": "why are GPUs and RAM required by these major corporations to an extent that a global shortage is a result",
+              "real": true,
+              "at": [
+                1240,
+                1345
+              ]
+            },
+            {
+              "quote": "According to my knowledge, python is the main knowledge used for AI and machine learning systems",
+              "real": true,
+              "at": [
+                368,
+                464
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "All checkable technical claims regarding Python, neural networks, weights, and GPU/RAM shortages are correct.",
+          "counterfactual": "Already at 5.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [
+              {
+                "claim": "python is the main knowledge used for AI and machine learning systems",
+                "type": "checkable",
+                "verdict": "correct"
+              },
+              {
+                "claim": "neural network to tune weights in the process of machine learning",
+                "type": "checkable",
+                "verdict": "correct"
+              },
+              {
+                "claim": "global shortage of GPUs and RAM",
+                "type": "checkable",
+                "verdict": "correct"
+              }
+            ],
+            "evidence": [
+              "python is the main knowledge used for AI and machine learning systems, while I have tried multiple times",
+              "fed data to a neural network to tune weights in the process of machine learning",
+              "why are GPUs and RAM required by these major corporations to an extent that a global shortage is a result"
+            ],
+            "reasoning": "All checkable technical claims regarding Python, neural networks, weights, and GPU/RAM shortages are correct.",
+            "score": 5,
+            "counterfactual": "Already at 5."
+          }
+        },
+        "creativity": {
+          "score": 3,
+          "scores": [
+            3,
+            4,
+            3
+          ],
+          "spread": 1,
+          "confidence": "Medium",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "ever since AI became accessible I have been able to do much more, participate in events and competitions",
+              "real": true,
+              "at": [
+                2001,
+                2105
+              ]
+            },
+            {
+              "quote": "I have always been a high achiever and have tried to excel in everything and every task that I do but still there isn’t any certainty",
+              "real": true,
+              "at": [
+                1620,
+                1753
+              ]
+            },
+            {
+              "quote": "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling.",
+              "real": true,
+              "at": [
+                1442,
+                1580
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "The essay provides a competent, personalized perspective with specific angles (personal tutoring during exams, high achiever anxiety), fitting a solid 3.",
+          "counterfactual": "To move to 4, the student could introduce a novel perspective or angle on the societal or ethical implications of AI beyond standard personal tutor and job anxiety tropes.",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "Using AI as a personal tutor during CIEs and competitions as a direct empowering tool",
+              "Connecting the anxiety of a high achiever to the uncertainty of future job security and the economy"
+            ],
+            "evidence": [
+              "ever since AI became accessible I have been able to do much more, participate in events and competitions",
+              "I have always been a high achiever and have tried to excel in everything and every task that I do but still there isn’t any certainty"
+            ],
+            "reasoning": "The essay provides a competent, personalized perspective with specific angles (personal tutoring during exams, high achiever anxiety), fitting a solid 3.",
+            "score": 3,
+            "counterfactual": "To move to 4, the student could introduce a novel perspective or angle on the societal or ethical implications of AI beyond standard personal tutor and job anxiety tropes."
+          }
+        },
+        "novelty": {
+          "score": 2,
+          "scores": [
+            1,
+            2,
+            3
+          ],
+          "spread": 2,
+          "confidence": "Low",
+          "abstain": "The three runs disagreed by 2 points (1, 2, 3). A teacher should decide.",
+          "evidence": [
+            {
+              "quote": "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response",
+              "real": true,
+              "at": [
+                1442,
+                1569
+              ]
+            },
+            {
+              "quote": "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling.",
+              "real": true,
+              "at": [
+                1442,
+                1580
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "The central idea of a bittersweet reaction combining fear of job loss with hopefulness/utility is shared across other essays (like E4 and E7). The specific mention of Python programming attempts and hardware shortages overlaps with E10 and M1, making the ideas largely shared with other essays.",
+          "counterfactual": "To increase the novelty score, the essay would need to introduce a truly unique central argument not found in E4, E7, E10, or M1, such as a specific novel application or completely distinct philosophical perspective on AI.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Using AI as a personal tutor for exam preparation (CIEs)",
+                "shared_with": [
+                  "E7"
+                ]
+              },
+              {
+                "idea": "Anxiety about future job prospects despite being a high achiever",
+                "shared_with": [
+                  "E4",
+                  "E7",
+                  "M1"
+                ]
+              }
+            ],
+            "central_idea": "Having a bittersweet feeling of being scared about the future job market while remaining hopeful because AI acts as a personal tutor.",
+            "evidence": [
+              "When someone asks me about what I think about AI or what it makes me feel about my future, I always have a bittersweet response or feeling."
+            ],
+            "reasoning": "The central idea of a bittersweet reaction combining fear of job loss with hopefulness/utility is shared across other essays (like E4 and E7). The specific mention of Python programming attempts and hardware shortages overlaps with E10 and M1, making the ideas largely shared with other essays.",
+            "score": 2,
+            "counterfactual": "To increase the novelty score, the essay would need to introduce a truly unique central argument not found in E4, E7, E10, or M1, such as a specific novel application or completely distinct philosophical perspective on AI."
+          }
+        }
+      },
+      "abstain": null
+    }
+  },
+  {
+    "id": "E2",
+    "q": "Q2",
+    "text": "Over my life I have used AI in various ways, some of the ways being pretty conventional and some being a bit niche. During the early days of GPTs during covid times I mainly used AI for fun purposes: asking random questions, making poems about a specific topic and sometimes for study. AI was like a search engine for me, a magical one.\n\nOver time as I grew a bit older I started to realise the true potential of AI. It acted like my personal tutor, over the course of my o levels and even now during A levels it has immensely helped me in understanding difficult topics of physics or Further Math. A recent example is that of Projectile motion which I was struggling to understand. A key reason for using AI is that it understands me and adjusts according to my level and honestly that is a life saver. Moreover I have also used it often for career or educational advice. Furthermore, when generative AI came around I started making memes of myself and my friends using our faces and it was quite fun. I made funny songs and their lyrics related with my friend group and it was the funniest thing ever for the time.\n\nI am also doing Model UN for quite some time now, so AI is more often than not my key source for preparation, making speeches and policy papers. Adding on, nowadays I’m using it to develop my college passion project. I give AI detailed prompts and then it makes both the frontend and backend along with detailed instructions on how to make it all work together. To be very honest, it helps quite a bit as I’m still a beginner in coding and program development so yeah. Moreover, AI just makes my life easier if I have any data and have to make a graph, as I had to do for a presentation last week, I just sent raw data to Chat GPT and it gave me pie charts in a matter of seconds. This saves quite a bit of time compared to manually plotting the charts.\n\nWhile I don’t remember specifically asking people about why and how they use AI, I am aware of few of the ways. My parents for example use it to ask about minor health problems or fixes to inconveniences, sometimes also using it for office related work. Many of my friends use it for their studies, essays and test preparation. Some of them also use it to edit their photos before uploading them to make them look better, and to be very clear, I judge them on that. They also ask it for advice and similar stuff. A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications. But to round that all up, most of us use AI in very similar ways apart from a few minor things here and there.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q2",
+        "essay_id": "E2",
+        "started": "Sat Dec 26 2026 02:40:43 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 500,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "During the early days of GPTs during covid times I mainly used AI for fun purposes",
+                "Many of my friends use it for their studies, essays and test preparation.",
+                "My parents for example use it to ask about minor health problems or fixes to inconveniences, sometimes also using it for office related work."
+              ],
+              "reasoning": "The essay addresses how the author uses AI for both work/study and fun (parts a and b/c covered through friends and parents/colleagues). However, colleagues are only briefly mentioned via parents doing office work, making that part slightly thinner.",
+              "score": 4,
+              "counterfactual": "To move to a 5, the student should expand more specifically on colleagues rather than grouping office work under parents."
+            },
+            "factual": {
+              "claims": [],
+              "evidence": [],
+              "reasoning": "There are no hard checkable claims (statistics, named research, etc.) in the text; personal experiences and general descriptions of AI capabilities are uncheckable.",
+              "score": 5,
+              "counterfactual": "Already a 5."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI to create a digital twin of Pakistan's electrical grid for a college application project"
+              ],
+              "evidence": [
+                "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications."
+              ],
+              "reasoning": "The essay includes a couple of specific personal touches and detailed examples like coding a passion project and generating memes, but remains a standard competent personal essay.",
+              "score": 3,
+              "counterfactual": "To score a 4, the student could develop more original angles such as ethical or technical reflections on using AI for coding."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for studying and explaining difficult academic topics",
+                  "shared_with": [
+                    "E5",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using AI for coding and building passion projects",
+                  "shared_with": [
+                    "E5",
+                    "E11",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Friends using AI for schoolwork and essays",
+                  "shared_with": [
+                    "E8",
+                    "E11",
+                    "M2"
+                  ]
+                }
+              ],
+              "central_idea": "Personal evolution of AI use from early fun/memes to academic tutoring and coding passion projects",
+              "evidence": [
+                "Over time as I grew a bit older I started to realise the true potential of AI. It acted like my personal tutor"
+              ],
+              "reasoning": "Most main ideas, such as using AI for studies, coding help, and friends using it for homework, are shared with other essays in the batch.",
+              "score": 2,
+              "counterfactual": "To score higher, the essay would need a truly distinct central premise not shared by E5, E8, E11, or M2."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) answered",
+                  "pass": false
+                }
+              ],
+              "evidence": [
+                "During the early days of GPTs during covid times I mainly used AI for fun purposes",
+                "Many of my friends use it for their studies, essays and test preparation."
+              ],
+              "reasoning": "The essay thoroughly answers how the author uses AI for work and fun (part a) and compares it with friends (part b). However, it completely omits any mention of colleagues (part c), only briefly mentioning parents, making it missing one part of the question.",
+              "score": 2,
+              "counterfactual": "Adding a paragraph discussing how colleagues in a work or professional setting use AI compared to the author would move the score up."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "ChatGPT can generate pie charts from raw data",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "I just sent raw data to Chat GPT and it gave me pie charts in a matter of seconds."
+              ],
+              "reasoning": "All checkable claims regarding AI capabilities are correct, and personal experiences are uncheckable and do not count against the score.",
+              "score": 5,
+              "counterfactual": "The essay is already at 5 for factual correctness."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI to create a digital twin of Pakistan's electrical grid for a college application project"
+              ],
+              "evidence": [
+                "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications."
+              ],
+              "reasoning": "The essay contains a couple of specific personal touches like judging friends for photo editing and the digital twin project, but overall follows familiar student tropes of studying, coding, and making memes.",
+              "score": 3,
+              "counterfactual": "Including more unique, unexpected personal angles or deeper conceptual insights throughout the essay would raise the creativity score."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for studying difficult O/A level topics like projectile motion",
+                  "shared_with": [
+                    "E5",
+                    "E8",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using AI for coding passion projects and generating frontend/backend code",
+                  "shared_with": [
+                    "E5",
+                    "E11",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Friends using AI for studies and essays",
+                  "shared_with": [
+                    "E5",
+                    "E8",
+                    "E11",
+                    "M2"
+                  ]
+                }
+              ],
+              "central_idea": "Personal evolution in using AI from fun queries and memes during COVID to serious academic tutoring and coding passion projects.",
+              "evidence": [
+                "During the early days of GPTs during covid times I mainly used AI for fun purposes"
+              ],
+              "reasoning": "The central idea and all main ideas (studying, coding, friend usage) are shared across multiple other essays in the batch, making it a common essay type.",
+              "score": 1,
+              "counterfactual": "Introducing a truly unique central premise not found in other essays would raise the novelty score."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI (work and/or fun) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) comparison with friends answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) comparison with colleagues answered",
+                  "pass": false
+                }
+              ],
+              "evidence": [
+                "Many of my friends use it for their studies, essays and test preparation."
+              ],
+              "reasoning": "The essay thoroughly covers how the author uses AI for work, study, and fun (parts a and b), and mentions parents, but completely misses a comparison with colleagues in a professional/work setting.",
+              "score": 2,
+              "counterfactual": "Adding a paragraph comparing the author's AI usage with that of colleagues or coworkers would move the score up."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid",
+                  "type": "checkable",
+                  "verdict": "unverified"
+                }
+              ],
+              "evidence": [
+                "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications."
+              ],
+              "reasoning": "The claims made are largely personal experiences or anecdotal friend stories, which are uncheckable and do not count against the score. No clear false checkable claims are present.",
+              "score": 5,
+              "counterfactual": "The essay is already at 5 for factual correctness."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Making funny songs and memes using AI with friends' faces and custom lyrics"
+              ],
+              "evidence": [
+                "I made funny songs and their lyrics related with my friend group and it was the funniest thing ever for the time."
+              ],
+              "reasoning": "The essay includes familiar academic and coding uses of AI, but features a couple of specific personal touches like generating custom songs for friends and judging friends for photo editing.",
+              "score": 3,
+              "counterfactual": "Including more unique analogies or uncommon perspectives on AI usage would raise the creativity score."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for school subjects like physics and Model UN preparation",
+                  "shared_with": [
+                    "E5",
+                    "E8"
+                  ]
+                },
+                {
+                  "idea": "Using AI as a coding assistant for passion projects",
+                  "shared_with": [
+                    "E11",
+                    "M2"
+                  ]
+                }
+              ],
+              "central_idea": "Personal evolution of AI usage from random fun and poems during COVID to advanced studies, coding, and creative projects.",
+              "evidence": [
+                "During the early days of GPTs during covid times I mainly used AI for fun purposes: asking random questions, making poems"
+              ],
+              "reasoning": "Most main ideas—studying, coding help, friend comparisons—are shared with other essays in the batch, making this fairly typical.",
+              "score": 3,
+              "counterfactual": "Introducing a truly unique central angle not seen in other essays would push the novelty score higher."
+            }
+          }
+        ],
+        "fact_check": {
+          "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. "
+        },
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:43:08 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 2,
+          "scores": [
+            4,
+            2,
+            2
+          ],
+          "spread": 2,
+          "confidence": "Low",
+          "abstain": "The three runs disagreed by 2 points (4, 2, 2). A teacher should decide.",
+          "evidence": [
+            {
+              "quote": "During the early days of GPTs during covid times I mainly used AI for fun purposes",
+              "real": true,
+              "at": [
+                116,
+                198
+              ]
+            },
+            {
+              "quote": "Many of my friends use it for their studies, essays and test preparation.",
+              "real": true,
+              "at": [
+                2127,
+                2199
+              ]
+            },
+            {
+              "quote": "My parents for example use it to ask about minor health problems or fixes to inconveniences, sometimes also using it for office related work.",
+              "real": true,
+              "at": [
+                1985,
+                2125
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "The essay thoroughly answers how the author uses AI for work and fun (part a) and compares it with friends (part b). However, it completely omits any mention of colleagues (part c), only briefly mentioning parents, making it missing one part of the question.",
+          "counterfactual": "Adding a paragraph discussing how colleagues in a work or professional setting use AI compared to the author would move the score up.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) answered",
+                "pass": true
+              },
+              {
+                "check": "part (b) answered",
+                "pass": true
+              },
+              {
+                "check": "part (c) answered",
+                "pass": false
+              }
+            ],
+            "evidence": [
+              "During the early days of GPTs during covid times I mainly used AI for fun purposes",
+              "Many of my friends use it for their studies, essays and test preparation."
+            ],
+            "reasoning": "The essay thoroughly answers how the author uses AI for work and fun (part a) and compares it with friends (part b). However, it completely omits any mention of colleagues (part c), only briefly mentioning parents, making it missing one part of the question.",
+            "score": 2,
+            "counterfactual": "Adding a paragraph discussing how colleagues in a work or professional setting use AI compared to the author would move the score up."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I just sent raw data to Chat GPT and it gave me pie charts in a matter of seconds.",
+              "real": true,
+              "at": [
+                1716,
+                1797
+              ]
+            },
+            {
+              "quote": "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications.",
+              "real": true,
+              "at": [
+                2386,
+                2521
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "There are no hard checkable claims (statistics, named research, etc.) in the text; personal experiences and general descriptions of AI capabilities are uncheckable.",
+          "counterfactual": "Already a 5.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [],
+            "evidence": [],
+            "reasoning": "There are no hard checkable claims (statistics, named research, etc.) in the text; personal experiences and general descriptions of AI capabilities are uncheckable.",
+            "score": 5,
+            "counterfactual": "Already a 5."
+          }
+        },
+        "creativity": {
+          "score": 3,
+          "scores": [
+            3,
+            3,
+            3
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications.",
+              "real": true,
+              "at": [
+                2386,
+                2521
+              ]
+            },
+            {
+              "quote": "I made funny songs and their lyrics related with my friend group and it was the funniest thing ever for the time.",
+              "real": true,
+              "at": [
+                1003,
+                1115
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "The essay includes a couple of specific personal touches and detailed examples like coding a passion project and generating memes, but remains a standard competent personal essay.",
+          "counterfactual": "To score a 4, the student could develop more original angles such as ethical or technical reflections on using AI for coding.",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "Using AI to create a digital twin of Pakistan's electrical grid for a college application project"
+            ],
+            "evidence": [
+              "A friend of mine used AI to make a digital twin of Pakistan’s electrical grid as his passion for a project for his college applications."
+            ],
+            "reasoning": "The essay includes a couple of specific personal touches and detailed examples like coding a passion project and generating memes, but remains a standard competent personal essay.",
+            "score": 3,
+            "counterfactual": "To score a 4, the student could develop more original angles such as ethical or technical reflections on using AI for coding."
+          }
+        },
+        "novelty": {
+          "score": 2,
+          "scores": [
+            2,
+            1,
+            3
+          ],
+          "spread": 2,
+          "confidence": "Low",
+          "abstain": "The three runs disagreed by 2 points (2, 1, 3). A teacher should decide.",
+          "evidence": [
+            {
+              "quote": "Over time as I grew a bit older I started to realise the true potential of AI. It acted like my personal tutor",
+              "real": true,
+              "at": [
+                338,
+                448
+              ]
+            },
+            {
+              "quote": "During the early days of GPTs during covid times I mainly used AI for fun purposes",
+              "real": true,
+              "at": [
+                116,
+                198
+              ]
+            },
+            {
+              "quote": "During the early days of GPTs during covid times I mainly used AI for fun purposes: asking random questions, making poems",
+              "real": true,
+              "at": [
+                116,
+                237
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "Most main ideas, such as using AI for studies, coding help, and friends using it for homework, are shared with other essays in the batch.",
+          "counterfactual": "To score higher, the essay would need a truly distinct central premise not shared by E5, E8, E11, or M2.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Using AI for studying and explaining difficult academic topics",
+                "shared_with": [
+                  "E5",
+                  "M2"
+                ]
+              },
+              {
+                "idea": "Using AI for coding and building passion projects",
+                "shared_with": [
+                  "E5",
+                  "E11",
+                  "M2"
+                ]
+              },
+              {
+                "idea": "Friends using AI for schoolwork and essays",
+                "shared_with": [
+                  "E8",
+                  "E11",
+                  "M2"
+                ]
+              }
+            ],
+            "central_idea": "Personal evolution of AI use from early fun/memes to academic tutoring and coding passion projects",
+            "evidence": [
+              "Over time as I grew a bit older I started to realise the true potential of AI. It acted like my personal tutor"
+            ],
+            "reasoning": "Most main ideas, such as using AI for studies, coding help, and friends using it for homework, are shared with other essays in the batch.",
+            "score": 2,
+            "counterfactual": "To score higher, the essay would need a truly distinct central premise not shared by E5, E8, E11, or M2."
+          }
+        }
+      },
+      "abstain": null
+    }
+  },
+  {
+    "id": "E3",
+    "q": "Q3",
+    "text": "Writing has never been my strongest skill. Trust me when I say that I can do math for the whole day but will appear visibly upset when given to write even a short essay. And trust me, writing these 3 essays has been exceptionally difficult on me :( Ever since AI came around the best thing which has happened to me is that my need for writing things has reduced, while that may not fare well for my qualitative abilities, it has surely reduced my workload. I have used it for everything from school speeches, to slogans for our school’s house, albeit the slogans it gives are kinda cringe and unusable as of right now. Moreover, whenever I am writing a formal message I use it to check for phrasing and grammar correction.\n\nIf I have a script to prepare for a presentation or a speech for school or Model UN, I simply give a prompt to any GPT which includes the topic and the estimated time limit and my work is done. However it is true that it often gives unsatisfactory results, one thing I have noticed in particular is that its results often are not natural to say out loud, hence often I have to make additional prompts to make amends to those shortcomings. Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.\n\nOne thing which I love which AI uses to help me in thinking and understanding is that it comes down to my level. I'll elaborate on that; often really good teachers while teaching miss the basics of a topic, they probably assume that a student knows that or might not have the time to explain it. This is the biggest problem in traditional teaching approaches in my opinion. Ai on the other hand usually asks me 5-6 questions about the topic, understands the level I am currently on and then builds upon it.\n\nRecently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects; that genuinely helped a lot. Another great thing is that AI is really good at giving analogies, relating 2 different ideas by a common connection and that further strengthens my thinking and understanding of a subject.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q3",
+        "essay_id": "E3",
+        "started": "Sat Dec 26 2026 02:40:43 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 404,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI to write",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) the process I adopt",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how AI helps my writing or thinking",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have used it for everything from school speeches, to slogans for our school’s house",
+                "Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.",
+                "Another great thing is that AI is really good at giving analogies, relating 2 different ideas by a common connection and that further strengthens my thinking and understanding of a subject."
+              ],
+              "reasoning": "The essay addresses how AI is used for writing tasks like speeches and slogans (part a), describes the adoption of step-by-step prompting and adjusting for natural sound (part b), and explains how AI helps with thinking, analogies, and breaking down concepts (part c). Word count is 404 words, which is within the 400-700 range (no length penalty). All parts are answered, but part (b) is slightly less detailed than the others.",
+              "score": 4,
+              "counterfactual": "Expanding the specific step-by-step drafting process with more detail on how the essay is constructed from start to finish would move it to a 5."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "Recently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders"
+              ],
+              "reasoning": "The student describes using ChatGPT to generate a live simulation with sliders for economics. ChatGPT (via Advanced Data Analysis / Code Interpreter) is fully capable of writing python code or HTML/JS widgets for interactive economic simulations, making this claim factually plausible and correct.",
+              "score": 5,
+              "counterfactual": "It is already 5 as there are no factual errors."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI to build a live interactive simulation with sliders to learn economics supply and demand curves."
+              ],
+              "evidence": [
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+              ],
+              "reasoning": "The essay goes beyond standard brainstorming/grammar checking by detailing the creation of a custom interactive simulation via AI to understand economic curves. This is an original and well-developed example of thinking support.",
+              "score": 4,
+              "counterfactual": "Adding a second distinct original idea or analogy used during the writing process would elevate it to a 5."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for speeches, scripts, and formal message phrasing",
+                  "shared_with": [
+                    "E6",
+                    "E12"
+                  ]
+                },
+                {
+                  "idea": "Iterative prompting and refining unnatural text",
+                  "shared_with": [
+                    "E9",
+                    "M3"
+                  ]
+                },
+                {
+                  "idea": "AI explaining concepts at the student's level and using analogies",
+                  "shared_with": [
+                    "E6"
+                  ]
+                }
+              ],
+              "central_idea": "AI assessing the student's current knowledge level through diagnostic questioning and building interactive economic simulations.",
+              "evidence": [
+                "Ai on the other hand usually asks me 5-6 questions about the topic, understands the level I am currently on and then builds upon it.",
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+              ],
+              "reasoning": "While parts of the essay touch on common themes like speech-writing and phrasing, the central focus on AI conducting a diagnostic Q&A and building live interactive sliders for economic models is unique compared to the other essays.",
+              "score": 4,
+              "counterfactual": "If the interactive simulation idea were even more uniquely framed or combined with another rare angle, it could reach a 5."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI to write",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) the process I adopt",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how AI helps my writing or thinking about my subject",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have used it for everything from school speeches, to slogans for our school’s house",
+                "Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.",
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables"
+              ],
+              "reasoning": "The essay addresses all parts of the question: how AI is used for writing tasks (speeches, slogans, grammar), the adopted process (step-by-step prompts, refining unnatural text), and how it helps thinking (lowering to the student's level, creating simulations, analogies). Word count is 404, which is within the 400-700 range, so no length penalty applies.",
+              "score": 5,
+              "counterfactual": "The essay is already a 5 as it thoroughly covers all parts of the prompt in depth."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "Recently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders"
+              ],
+              "reasoning": "The technical capability of ChatGPT to write code or generate interactive elements like a simulation with sliders is correct.",
+              "score": 5,
+              "counterfactual": "No changes needed as there are no factual errors."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI to create interactive simulations with sliders for economics concepts like supply and demand curves"
+              ],
+              "evidence": [
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+              ],
+              "reasoning": "The idea of having ChatGPT build a custom interactive simulation with sliders to learn economics is a distinct, well-developed example that goes beyond standard brainstorming or editing uses.",
+              "score": 4,
+              "counterfactual": "To reach a 5, include multiple distinct original angles or analogies developed with similar depth."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using step-by-step prompts to refine unnatural AI writing",
+                  "shared_with": [
+                    "E6",
+                    "M3"
+                  ]
+                },
+                {
+                  "idea": "Using AI as an interactive tutor that assesses current understanding and gives analogies",
+                  "shared_with": [
+                    "E6"
+                  ]
+                }
+              ],
+              "central_idea": "Using AI to generate interactive simulations with sliders for learning complex concepts",
+              "evidence": [
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+              ],
+              "reasoning": "The central idea of using AI to generate a live interactive simulation for economics is unique compared to the other essays, which mostly focus on brainstorming, outlining, and editing.",
+              "score": 4,
+              "counterfactual": "To get a 5, a second major unique idea would need to be present that appears in none of the other essays."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI to write",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) the process I adopt",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how AI helps my writing or thinking about my subject",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I have used it for everything from school speeches, to slogans for our school’s house",
+                "Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.",
+                "Another great thing is that AI is really good at giving analogies, relating 2 different ideas by a common connection"
+              ],
+              "reasoning": "The student covers how they use AI for writing (speeches, slogans, grammar), the process they adopt (step-by-step prompts, making amends for unnatural phrasing), and how AI helps their thinking (coming down to their level, simulations, analogies). Every part is answered well, placing it at a 5.",
+              "score": 5,
+              "counterfactual": "The essay already answers all parts of the question in sufficient depth."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "Recently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders"
+              ],
+              "reasoning": "ChatGPT can generate interactive HTML/JS simulations or python-based tools, making this a correct checkable claim.",
+              "score": 5,
+              "counterfactual": "The claim is correct, so no change is needed."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using AI to create interactive live simulations with sliders for economic variables to understand supply and demand."
+              ],
+              "evidence": [
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+              ],
+              "reasoning": "The idea of having ChatGPT build a custom interactive simulation with sliders for economics is a specific, well-developed, and relatively original example compared to standard brainstorming or grammar-checking mentions.",
+              "score": 4,
+              "counterfactual": "To reach a 5, the essay would need a second equally novel and well-developed idea or analogy that stands out uniquely."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for speeches and formal messages / phrasing",
+                  "shared_with": [
+                    "E6",
+                    "E9"
+                  ]
+                },
+                {
+                  "idea": "Iterative prompting and fixing unnatural AI output",
+                  "shared_with": [
+                    "E9",
+                    "M3"
+                  ]
+                },
+                {
+                  "idea": "Using AI to explain concepts at the student's level",
+                  "shared_with": [
+                    "E6"
+                  ]
+                }
+              ],
+              "central_idea": "Using AI to generate live simulations with sliders for economic concepts.",
+              "evidence": [
+                "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables"
+              ],
+              "reasoning": "The central idea of using ChatGPT to build custom interactive simulations is not present in E6, E9, E12, or M3, making it a rare/unique central idea.",
+              "score": 4,
+              "counterfactual": "To get a 5, a second main idea would also need to be entirely absent from all other essays."
+            }
+          }
+        ],
+        "fact_check": {
+          "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. "
+        },
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:43:07 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 5,
+          "scores": [
+            4,
+            5,
+            5
+          ],
+          "spread": 1,
+          "confidence": "Medium",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I have used it for everything from school speeches, to slogans for our school’s house",
+              "real": true,
+              "at": [
+                457,
+                542
+              ]
+            },
+            {
+              "quote": "Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.",
+              "real": true,
+              "at": [
+                1163,
+                1299
+              ]
+            },
+            {
+              "quote": "Another great thing is that AI is really good at giving analogies, relating 2 different ideas by a common connection and that further strengthens my thinking and understanding of a subject.",
+              "real": true,
+              "at": [
+                2029,
+                2217
+              ]
+            },
+            {
+              "quote": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables",
+              "real": true,
+              "at": [
+                1885,
+                1978
+              ]
+            }
+          ],
+          "verified": 4,
+          "reasoning": "The essay addresses all parts of the question: how AI is used for writing tasks (speeches, slogans, grammar), the adopted process (step-by-step prompts, refining unnatural text), and how it helps thinking (lowering to the student's level, creating simulations, analogies). Word count is 404, which is within the 400-700 range, so no length penalty applies.",
+          "counterfactual": "The essay is already a 5 as it thoroughly covers all parts of the prompt in depth.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) how I use AI to write",
+                "pass": true
+              },
+              {
+                "check": "part (b) the process I adopt",
+                "pass": true
+              },
+              {
+                "check": "part (c) how AI helps my writing or thinking about my subject",
+                "pass": true
+              }
+            ],
+            "evidence": [
+              "I have used it for everything from school speeches, to slogans for our school’s house",
+              "Learning from these experiences I have understood that a good response requires a specific step by step prompt and that is what I do now.",
+              "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables"
+            ],
+            "reasoning": "The essay addresses all parts of the question: how AI is used for writing tasks (speeches, slogans, grammar), the adopted process (step-by-step prompts, refining unnatural text), and how it helps thinking (lowering to the student's level, creating simulations, analogies). Word count is 404, which is within the 400-700 range, so no length penalty applies.",
+            "score": 5,
+            "counterfactual": "The essay is already a 5 as it thoroughly covers all parts of the prompt in depth."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "Recently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders",
+              "real": true,
+              "at": [
+                1810,
+                1933
+              ]
+            }
+          ],
+          "verified": 1,
+          "reasoning": "The student describes using ChatGPT to generate a live simulation with sliders for economics. ChatGPT (via Advanced Data Analysis / Code Interpreter) is fully capable of writing python code or HTML/JS widgets for interactive economic simulations, making this claim factually plausible and correct.",
+          "counterfactual": "It is already 5 as there are no factual errors.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [
+              {
+                "claim": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects",
+                "type": "checkable",
+                "verdict": "correct"
+              }
+            ],
+            "evidence": [
+              "Recently in economics I was trying to understand supply and demand curves. Chat GPT built me a live simulation with sliders"
+            ],
+            "reasoning": "The student describes using ChatGPT to generate a live simulation with sliders for economics. ChatGPT (via Advanced Data Analysis / Code Interpreter) is fully capable of writing python code or HTML/JS widgets for interactive economic simulations, making this claim factually plausible and correct.",
+            "score": 5,
+            "counterfactual": "It is already 5 as there are no factual errors."
+          }
+        },
+        "creativity": {
+          "score": 4,
+          "scores": [
+            4,
+            4,
+            4
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects",
+              "real": true,
+              "at": [
+                1885,
+                1998
+              ]
+            }
+          ],
+          "verified": 1,
+          "reasoning": "The essay goes beyond standard brainstorming/grammar checking by detailing the creation of a custom interactive simulation via AI to understand economic curves. This is an original and well-developed example of thinking support.",
+          "counterfactual": "Adding a second distinct original idea or analogy used during the writing process would elevate it to a 5.",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "Using AI to build a live interactive simulation with sliders to learn economics supply and demand curves."
+            ],
+            "evidence": [
+              "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+            ],
+            "reasoning": "The essay goes beyond standard brainstorming/grammar checking by detailing the creation of a custom interactive simulation via AI to understand economic curves. This is an original and well-developed example of thinking support.",
+            "score": 4,
+            "counterfactual": "Adding a second distinct original idea or analogy used during the writing process would elevate it to a 5."
+          }
+        },
+        "novelty": {
+          "score": 4,
+          "scores": [
+            4,
+            4,
+            4
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "Ai on the other hand usually asks me 5-6 questions about the topic, understands the level I am currently on and then builds upon it.",
+              "real": true,
+              "at": [
+                1676,
+                1807
+              ]
+            },
+            {
+              "quote": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects",
+              "real": true,
+              "at": [
+                1885,
+                1998
+              ]
+            },
+            {
+              "quote": "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables",
+              "real": true,
+              "at": [
+                1885,
+                1978
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "While parts of the essay touch on common themes like speech-writing and phrasing, the central focus on AI conducting a diagnostic Q&A and building live interactive sliders for economic models is unique compared to the other essays.",
+          "counterfactual": "If the interactive simulation idea were even more uniquely framed or combined with another rare angle, it could reach a 5.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Using AI for speeches, scripts, and formal message phrasing",
+                "shared_with": [
+                  "E6",
+                  "E12"
+                ]
+              },
+              {
+                "idea": "Iterative prompting and refining unnatural text",
+                "shared_with": [
+                  "E9",
+                  "M3"
+                ]
+              },
+              {
+                "idea": "AI explaining concepts at the student's level and using analogies",
+                "shared_with": [
+                  "E6"
+                ]
+              }
+            ],
+            "central_idea": "AI assessing the student's current knowledge level through diagnostic questioning and building interactive economic simulations.",
+            "evidence": [
+              "Ai on the other hand usually asks me 5-6 questions about the topic, understands the level I am currently on and then builds upon it.",
+              "Chat GPT built me a live simulation with sliders so that I can adjust the values of variables and see the effects"
+            ],
+            "reasoning": "While parts of the essay touch on common themes like speech-writing and phrasing, the central focus on AI conducting a diagnostic Q&A and building live interactive sliders for economic models is unique compared to the other essays.",
+            "score": 4,
+            "counterfactual": "If the interactive simulation idea were even more uniquely framed or combined with another rare angle, it could reach a 5."
+          }
+        }
+      },
+      "abstain": null
+    }
+  },
+  {
+    "id": "E4",
+    "q": "Q1",
+    "text": "If I would have been asked about how well I know about AI or how much control I have over my artificial intelligence skills, I might have acted a little hesitant while answering.Even to this day I am not that confident about being an expert at this field as I am just a beginner to understand how computer sciences work and how we can use AI smartly and efficiently. However I am familiar with how it is accessible to every individual and is not just a tool used by scientists. It is now a part of everyone's daily life and is used by millions of users globally.\n\nAs far as my current understanding of AI, I know that these are such tools which with the help of computers and machines are trained to answer and provide answers that resemble human intelligence and human way of answering questions. They do not only answer questions, but generate responses, assignments, images as well as are used for grading systems. I am familiar that tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient to interact with AI tools.\n\nHowever there are a lot of things that I am not quite familiar with. I find it quite confusing how AI can store so much information and how it provides us with answers within seconds. Also how can AI process a huge variety of information and give answers accordingly like I'm shocked that how can a machine provide answers that sound so human like. I have recently started learning about large language models which do make it easier as it answers my queries but I still struggle to understand some technical concepts and explanations. This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other.\n\nWhenever I think about AI and its growing influence I feel excited and a bit overwhelmed as well. It's interesting to know how AI tools and bots are there to answer our questions and requests while being easily accessible and taking less time. It's quite easier to do tasks today with the help of AI whether it's academic help or any other need of our daily life's. AI can provide us with whatever we ask for in just one click.\n\nBut keeping all this aside, I am a little bit overwhelmed as technology is developing so fast that it's difficult to cope up with every tool, bot and advancement. I really want to discover and connect with every advancement made in technology and try new AI models and bots. I also understand how difficult it might be to go on with the developing world for people who are still not familiar with AI and technology. Along with that I'm concerned that is AI truly something to rely on regarding privacy and accuracy? I think that we should not completely trust AI tools or should we be careful while dealing with such tools.\n\nAt this moment, I am confident that I'm able to differentiate between the positive and negative aspects of AI and I can responsibly deal with such tools. Yes I might not be much familiar with different kinds of tools and how it is related to computer sciences but yes there's always room for improvement and learning and me as a beginner is not embarrassed about being new to this in fact, I would love to learn more AI tools and how they work!\n\nI think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing and in process to develop their skills. I want to be more confident in my skills and I would love to question myself on how far I have improved. I'm sure that by learning and exploring more about AI I will too, be fully prepared to face a future influenced by AI, even if it's taking small steps at the beginning.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q1",
+        "essay_id": "E4",
+        "started": "Sat Dec 26 2026 02:43:21 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 672,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "As far as my current understanding of AI, I know that these are such tools which with the help of computers"
+              ],
+              "reasoning": "All three parts of the prompt (what the student knows, doesn't know, and how they feel about readiness for the future) are addressed throughout the essay with adequate detail. Word count is 672, which is within the allowed 400-700 words range.",
+              "score": 5,
+              "counterfactual": "The essay is already a 5 on Following Instructions."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "Claude, Chat GPT, Gemini are accessible to almost everyone and generate text, images, and assist with grading.",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "I am familiar that tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient"
+              ],
+              "reasoning": "The basic checkable claims regarding existing generative AI tools (ChatGPT, Claude, Gemini) and their capabilities are accurate.",
+              "score": 5,
+              "counterfactual": "The essay is already a 5 on Factual Correctness."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Distinction between knowing how to use AI vs learning how AI actually works."
+              ],
+              "evidence": [
+                "This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other."
+              ],
+              "reasoning": "The essay presents familiar reflections ( excitement mixed with being overwhelmed, standard AI tools, speed of processing), but includes personal touches and clear distinction between user proficiency and underlying technical mechanics. It fits the profile of a typical competent essay (score 3).",
+              "score": 3,
+              "counterfactual": "To reach a 4, the author could introduce a clearly original developed idea or expand their personal perspective into multiple distinct angles (e.g., social impact on non-tech populations or specific ethical dilemmas)."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Knows AI responds like human intelligence and lists major LLMs (ChatGPT, Claude, Gemini)",
+                  "shared_with": [
+                    "E1",
+                    "E7",
+                    "E10",
+                    "M1"
+                  ]
+                },
+                {
+                  "idea": "Doesn't know how AI stores huge data, operates fast under the hood, or technical ML mechanics",
+                  "shared_with": [
+                    "E1",
+                    "E10",
+                    "M1"
+                  ]
+                },
+                {
+                  "idea": "Feels both excited and overwhelmed by the pace of change, concerned about privacy/accuracy, but determined to keep learning step-by-step",
+                  "shared_with": [
+                    "E7",
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "AI is accessible daily to non-experts, making user literacy distinct from technical understanding, requiring a willingness to continuously learn to stay future-ready.",
+              "evidence": [
+                "I think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing"
+              ],
+              "reasoning": "All main ideas (tool usage vs back-end technical mystery, feeling overwhelmed yet optimistic, privacy concerns) are shared with the other essays, though given a personal framing.",
+              "score": 2,
+              "counterfactual": "To reach a 3, at least one main idea in the essay would need to be unique compared to E1, E7, E10, and M1."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "As far as my current understanding of AI, I know that these are such tools which with the help of computers and machines are trained to answer",
+                "However there are a lot of things that I am not quite familiar with. I find it quite confusing how AI can store so much information",
+                "Whenever I think about AI and its growing influence I feel excited and a bit overwhelmed as well."
+              ],
+              "reasoning": "The essay answers every part of the question: what the student knows about AI (tools like Claude, ChatGPT, Gemini and their basic functions), what they don't know (how it stores info and processes variety quickly), and how they feel about the future (excited, overwhelmed, but willing to learn). The word count is 672 words, which falls into the 400-700 range, so no length penalty applies.",
+              "score": 5,
+              "counterfactual": "Already at 5."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "tools like Claude, Chat GPT, Gemini are all in access with almost everyone",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "large language models which do make it easier as it answers my queries",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "tools like Claude, Chat GPT, Gemini are all in access with almost everyone",
+                "I have recently started learning about large language models which do make it easier"
+              ],
+              "reasoning": "All checkable claims regarding accessible AI tools and LLMs are correct. There are no false or invented facts.",
+              "score": 5,
+              "counterfactual": "Already at 5."
+            },
+            "creativity": {
+              "original_ideas": [
+                "distinguishing between knowing how to use AI and knowing how AI works as a foundational learning milestone"
+              ],
+              "evidence": [
+                "This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other."
+              ],
+              "reasoning": "The essay expresses standard beginner reflections on AI, but includes a clear personal insight about the difference between usage literacy and technical understanding. It counts as a typical competent essay with personal touches.",
+              "score": 3,
+              "counterfactual": "Adding a unique analogy about learning to code or building an AI model would push it to a 4."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Knows basic AI tools like ChatGPT, Claude, and Gemini",
+                  "shared_with": [
+                    "E1",
+                    "E7"
+                  ]
+                },
+                {
+                  "idea": "Doesn't understand how AI stores information and processes data so quickly",
+                  "shared_with": [
+                    "M1"
+                  ]
+                },
+                {
+                  "idea": "Excited and overwhelmed about the fast pace of development",
+                  "shared_with": [
+                    "E1"
+                  ]
+                }
+              ],
+              "central_idea": "Being a beginner who wants to learn and feels that the future belongs to those willing to develop skills rather than just experts.",
+              "evidence": [
+                "I think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing and in process to develop their skills."
+              ],
+              "reasoning": "The central idea and all supporting points (knowing basic tools, confusion over technical workings, feeling overwhelmed yet hopeful) are shared by multiple other essays (E1, E7, M1).",
+              "score": 1,
+              "counterfactual": "Introducing a completely unique perspective, such as focusing on AI's impact on art or a specific non-standard application, would raise the score."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "As far as my current understanding of AI, I know that these are such tools which with the help of computers and machines are trained to answer",
+                "However there are a lot of things that I am not quite familiar with. I find it quite confusing how AI can store so much information",
+                "Whenever I think about AI and its growing influence I feel excited and a bit overwhelmed as well."
+              ],
+              "reasoning": "The essay successfully addresses all three parts of the prompt: what the student knows about AI (tools like Claude, ChatGPT, Gemini, generating text/images), what they don't know (how it stores so much information and processes data so quickly), and how they feel about their readiness for the future (excited yet overwhelmed, but willing to learn and take small steps). Length is 672 words, which falls slightly outside the 500-600 range but well within the 400-700 range, so no penalty is applied.",
+              "score": 5,
+              "counterfactual": "The essay already answers every part in depth and falls within the acceptable length range."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "tools like Claude, Chat GPT, Gemini are all in access with almost everyone",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "large language models which do make it easier as it answers my queries",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient to interact with AI tools."
+              ],
+              "reasoning": "The checkable claims regarding AI tools (Claude, ChatGPT, Gemini) and large language models are factually correct. There are no false or invented technical claims.",
+              "score": 5,
+              "counterfactual": "The essay contains only correct checkable claims."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Distinguishing that knowing how to use AI and learning how AI works are completely different from each other"
+              ],
+              "evidence": [
+                "This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other."
+              ],
+              "reasoning": "The essay presents a standard competent reflection on AI, touching upon personal feelings, accessibility, and privacy concerns. While it contains the clear insight regarding user vs. creator knowledge, the overall ideas are fairly familiar, fitting a typical competent student essay.",
+              "score": 3,
+              "counterfactual": "Adding a unique, specific analogy about the gap between using and building AI would move the score up."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Excited and overwhelmed by fast-paced developments",
+                  "shared_with": [
+                    "M1",
+                    "E7"
+                  ]
+                },
+                {
+                  "idea": "Knowing how to use AI versus knowing how it works internally",
+                  "shared_with": [
+                    "E1",
+                    "M1"
+                  ]
+                },
+                {
+                  "idea": "Concerns about privacy and accuracy",
+                  "shared_with": [
+                    "E7"
+                  ]
+                }
+              ],
+              "central_idea": "Being a beginner who is overwhelmed by the speed of AI development but eager to learn and take small steps",
+              "evidence": [
+                "I am a little bit overwhelmed as technology is developing so fast that it's difficult to cope up with every tool, bot and advancement."
+              ],
+              "reasoning": "All main ideas in this essay (feeling overwhelmed by rapid change, knowing how to use tools vs. understanding backend mechanics, privacy/accuracy concerns, and a willingness to learn) are shared by multiple other essays in the dataset (such as E1, E7, and M1).",
+              "score": 1,
+              "counterfactual": "Introducing a completely unique angle, such as exploring AI's impact through a specific niche hobby or unusual personal context, would raise the novelty score."
+            }
+          }
+        ],
+        "fact_check": {
+          "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. "
+        },
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:46:29 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "As far as my current understanding of AI, I know that these are such tools which with the help of computers",
+              "real": true,
+              "at": [
+                564,
+                671
+              ]
+            },
+            {
+              "quote": "As far as my current understanding of AI, I know that these are such tools which with the help of computers and machines are trained to answer",
+              "real": true,
+              "at": [
+                564,
+                706
+              ]
+            },
+            {
+              "quote": "However there are a lot of things that I am not quite familiar with. I find it quite confusing how AI can store so much information",
+              "real": true,
+              "at": [
+                1070,
+                1201
+              ]
+            },
+            {
+              "quote": "Whenever I think about AI and its growing influence I feel excited and a bit overwhelmed as well.",
+              "real": true,
+              "at": [
+                1734,
+                1830
+              ]
+            }
+          ],
+          "verified": 4,
+          "reasoning": "All three parts of the prompt (what the student knows, doesn't know, and how they feel about readiness for the future) are addressed throughout the essay with adequate detail. Word count is 672, which is within the allowed 400-700 words range.",
+          "counterfactual": "The essay is already a 5 on Following Instructions.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) answered",
+                "pass": true
+              },
+              {
+                "check": "part (b) answered",
+                "pass": true
+              },
+              {
+                "check": "part (c) answered",
+                "pass": true
+              }
+            ],
+            "evidence": [
+              "As far as my current understanding of AI, I know that these are such tools which with the help of computers"
+            ],
+            "reasoning": "All three parts of the prompt (what the student knows, doesn't know, and how they feel about readiness for the future) are addressed throughout the essay with adequate detail. Word count is 672, which is within the allowed 400-700 words range.",
+            "score": 5,
+            "counterfactual": "The essay is already a 5 on Following Instructions."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I am familiar that tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient",
+              "real": true,
+              "at": [
+                918,
+                1041
+              ]
+            },
+            {
+              "quote": "tools like Claude, Chat GPT, Gemini are all in access with almost everyone",
+              "real": true,
+              "at": [
+                937,
+                1011
+              ]
+            },
+            {
+              "quote": "I have recently started learning about large language models which do make it easier",
+              "real": true,
+              "at": [
+                1419,
+                1503
+              ]
+            },
+            {
+              "quote": "tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient to interact with AI tools.",
+              "real": true,
+              "at": [
+                937,
+                1067
+              ]
+            }
+          ],
+          "verified": 4,
+          "reasoning": "The basic checkable claims regarding existing generative AI tools (ChatGPT, Claude, Gemini) and their capabilities are accurate.",
+          "counterfactual": "The essay is already a 5 on Factual Correctness.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [
+              {
+                "claim": "Claude, Chat GPT, Gemini are accessible to almost everyone and generate text, images, and assist with grading.",
+                "type": "checkable",
+                "verdict": "correct"
+              }
+            ],
+            "evidence": [
+              "I am familiar that tools like Claude, Chat GPT, Gemini are all in access with almost everyone which have made it convenient"
+            ],
+            "reasoning": "The basic checkable claims regarding existing generative AI tools (ChatGPT, Claude, Gemini) and their capabilities are accurate.",
+            "score": 5,
+            "counterfactual": "The essay is already a 5 on Factual Correctness."
+          }
+        },
+        "creativity": {
+          "score": 3,
+          "scores": [
+            3,
+            3,
+            3
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other.",
+              "real": true,
+              "at": [
+                1606,
+                1731
+              ]
+            }
+          ],
+          "verified": 1,
+          "reasoning": "The essay presents familiar reflections ( excitement mixed with being overwhelmed, standard AI tools, speed of processing), but includes personal touches and clear distinction between user proficiency and underlying technical mechanics. It fits the profile of a typical competent essay (score 3).",
+          "counterfactual": "To reach a 4, the author could introduce a clearly original developed idea or expand their personal perspective into multiple distinct angles (e.g., social impact on non-tech populations or specific ethical dilemmas).",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "Distinction between knowing how to use AI vs learning how AI actually works."
+            ],
+            "evidence": [
+              "This is what made me understand that knowing how to use AI and learning how AI works are completely different from each other."
+            ],
+            "reasoning": "The essay presents familiar reflections ( excitement mixed with being overwhelmed, standard AI tools, speed of processing), but includes personal touches and clear distinction between user proficiency and underlying technical mechanics. It fits the profile of a typical competent essay (score 3).",
+            "score": 3,
+            "counterfactual": "To reach a 4, the author could introduce a clearly original developed idea or expand their personal perspective into multiple distinct angles (e.g., social impact on non-tech populations or specific ethical dilemmas)."
+          }
+        },
+        "novelty": {
+          "score": 1,
+          "scores": [
+            2,
+            1,
+            1
+          ],
+          "spread": 1,
+          "confidence": "Medium",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing",
+              "real": true,
+              "at": [
+                3234,
+                3363
+              ]
+            },
+            {
+              "quote": "I think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing and in process to develop their skills.",
+              "real": true,
+              "at": [
+                3234,
+                3402
+              ]
+            },
+            {
+              "quote": "I am a little bit overwhelmed as technology is developing so fast that it's difficult to cope up with every tool, bot and advancement.",
+              "real": true,
+              "at": [
+                2191,
+                2324
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "The central idea and all supporting points (knowing basic tools, confusion over technical workings, feeling overwhelmed yet hopeful) are shared by multiple other essays (E1, E7, M1).",
+          "counterfactual": "Introducing a completely unique perspective, such as focusing on AI's impact on art or a specific non-standard application, would raise the score.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Knows basic AI tools like ChatGPT, Claude, and Gemini",
+                "shared_with": [
+                  "E1",
+                  "E7"
+                ]
+              },
+              {
+                "idea": "Doesn't understand how AI stores information and processes data so quickly",
+                "shared_with": [
+                  "M1"
+                ]
+              },
+              {
+                "idea": "Excited and overwhelmed about the fast pace of development",
+                "shared_with": [
+                  "E1"
+                ]
+              }
+            ],
+            "central_idea": "Being a beginner who wants to learn and feels that the future belongs to those willing to develop skills rather than just experts.",
+            "evidence": [
+              "I think that it's not important for the future to only belong to those who know most about AI, but also for those who are willing and in process to develop their skills."
+            ],
+            "reasoning": "The central idea and all supporting points (knowing basic tools, confusion over technical workings, feeling overwhelmed yet hopeful) are shared by multiple other essays (E1, E7, M1).",
+            "score": 1,
+            "counterfactual": "Introducing a completely unique perspective, such as focusing on AI's impact on art or a specific non-standard application, would raise the score."
+          }
+        }
+      },
+      "abstain": null
+    }
+  },
+  {
+    "id": "E5",
+    "q": "Q2",
+    "text": "My current experience with AI is in such a way that it has almost become a part of my daily life academically and personally. I do require the use of AI to assist me in learning new things and to give me new ideas that I can implement in my assignments and tasks. Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions regarding what can improve my writing and development of points. I find AI useful as it also tests me on concepts I just learned, gives me challenges, resources and gives me extra knowledge. I believe that AI is quite helpful and makes learning more effective.\n\nI also use AI to help me in project based learning as it shows me how I can solve real world issues and bring relevant points and questions in my project to work on. AI tools also help me brainstorm my previous knowledge to come up with project ideas, explore different points of views and to absorb how different technologies operate and work.\n\nIt also helps me organize my information and to give me additional creative points by giving me access to such detailed information that I was not previously educated about, allowing me to bring different perspectives and views in my project.\n\nAlong with that, I also use AI to help me with my writing and presentations. Usually I have a strong vision and understanding about an idea but I do not know how to bring it into words and how to communicate it properly. There, AI helps me by giving me an organized and clear sample of my thoughts by importing my vocabulary and by structuring my thoughts. Whenever I'm writing or doing research on an assigned topic, AI helps me make my work sound more professional and guides me on my weak areas.\n\nApart from academics,I also use AI for fun and creativity. I test AI by giving them different prompts and by asking them to generate fun posters and pictures. I also ask questions to improve my general knowledge. I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical and academic stuff and can help us give creative ideas and talk like a friend. This makes it fun to use AI as it entertains us with fun and creative ideas.\n\nIf I compare my AI usage with my fellows and friends, I just say that everyone has different ways and different approaches when it comes to using AI. Some use AI to get help with their tasks or to get short summaries of their tasks and to find short answers while others explore areas like coding, data analysis and research based tasks. I, as a student, use AI to experiment with new ideas to understand difficult concepts. I also believe that if we all share our understanding related to the usage of AI within a classroom or friend circle, we can help each other get more productive and confident.\n\nHowever I do agree and understand that we have to be very responsible while using AI as it can mislead us by giving us wrong information as it does not always give us accurate information. It can give us inaccurate calculations and information that is completely false. To avoid this, I try rechecking the information provided by AI tools and understand the reasoning behind the answer instead of just blindly trusting the tools. We should use AI to strengthen our abilities instead of just completely relying on it and let it substitute our critical and creative learning skills.\n\nIn conclusion, I would say that AI has helped me throughout by supporting my ideas and by helping me improve in my weak areas. It feeds my curiosity and helps me get familiar with topics beyond my textbook. Compared with my friends and fellows, I'm confident about using AI in different ways in my life. I'm also familiar with the fact that AI is evolving throughout and we need to develop a clear understanding of the advancing technology. I believe that using AI in an effective way can help us prepare for the future world and to become a capable individual in the future.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q2",
+        "essay_id": "E5",
+        "started": "Sat Dec 26 2026 02:43:08 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 718,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI (work and/or fun)",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) comparison with friends",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) comparison with colleagues",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "If I compare my AI usage with my fellows and friends, I just say that everyone has different ways"
+              ],
+              "reasoning": "The essay discusses how the author uses AI for academic work and fun. It compares this with friends and fellows/classmates, but it misses a distinct comparison with colleagues (treating fellows/friends together, and the word count is 718 words which is outside the 400-700 range, lowering the score by 1).",
+              "score": 3,
+              "counterfactual": "Explicitly add a comparison with workplace colleagues alongside friends and classmates, and reduce the length to be within 400-700 words."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "AI tools help me brainstorm my previous knowledge to come up with project ideas",
+                  "type": "personal",
+                  "verdict": "unverified"
+                }
+              ],
+              "evidence": [
+                "AI tools also help me brainstorm my previous knowledge to come up with project ideas"
+              ],
+              "reasoning": "The essay contains personal experiences and subjective opinions about AI usage rather than checkable external facts, statistics, or named technical products.",
+              "score": 5,
+              "counterfactual": "The score is already 5 as there are no false checkable claims."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using ChatGPT as a personal therapist to talk like a friend"
+              ],
+              "evidence": [
+                "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical"
+              ],
+              "reasoning": "The ideas are mostly familiar (studying, writing help, making pictures), but using ChatGPT as a personal therapist adds a specific personal touch, making it a competent typical essay.",
+              "score": 3,
+              "counterfactual": "Include more unique, well-developed analogies or unexpected use cases for AI beyond standard studying and brainstorming."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for understanding complex concepts and writing help",
+                  "shared_with": [
+                    "E2",
+                    "E8",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using AI as a personal therapist or companion",
+                  "shared_with": []
+                }
+              ],
+              "central_idea": "Using AI for academic support and conceptual understanding while being mindful of inaccuracies.",
+              "evidence": [
+                "Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions"
+              ],
+              "reasoning": "The central idea of using AI for academics and learning is shared across multiple essays (E2, E8, M2), though the therapist angle is a unique touch.",
+              "score": 2,
+              "counterfactual": "Focus the essay around a completely unique central premise not shared by other essays."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI (work and/or fun)",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) comparison with friends",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) comparison with colleagues",
+                  "pass": false
+                }
+              ],
+              "evidence": [
+                "If I compare my AI usage with my fellows and friends, I just say that everyone has different ways"
+              ],
+              "reasoning": "The essay discusses how the author uses AI for academic/work and fun (part a), compares usage with friends (part b), but misses a specific comparison with colleagues (referring only to fellows and friends, without distinguishing professional colleagues). Word count is 718 words, which is outside the 400-700 range (actually 718 words is just over 700? Wait, the prompt says word count is 718. 718 is outside 400-700? No, 718 > 700. Wait, 718 is outside 500-600 (lowered by 1 if outside 400-700). Since 718 is > 700, the length penalty applies. Also missing colleagues makes it miss part (c), so it's a 2.",
+              "score": 2,
+              "counterfactual": "Explicitly discuss colleagues in addition to friends, and trim the word count to under 700 words."
+            },
+            "factual": {
+              "claims": [],
+              "evidence": [],
+              "reasoning": "There are no checkable claims such as statistics, dates, named research, or technical explanations of how AI works.",
+              "score": 5,
+              "counterfactual": "Already 5 as there are no checkable claims."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using ChatGPT as a personal therapist to talk like a friend and explore creative ideas."
+              ],
+              "evidence": [
+                "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical"
+              ],
+              "reasoning": "The essay presents mostly familiar academic and fun uses of AI, though using it as a 'personal therapist' adds a specific personal touch. Overall, it's a typical competent essay.",
+              "score": 3,
+              "counterfactual": "Add a unique, highly developed analogy or unconventional application of AI beyond standard studying and chatting."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI for understanding complex concepts and structuring writing",
+                  "shared_with": [
+                    "E8",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using AI for fun, generating images, and general knowledge",
+                  "shared_with": [
+                    "E2",
+                    "M2"
+                  ]
+                }
+              ],
+              "central_idea": "Using AI as a learning assistant and personal tutor alternative for academic tasks",
+              "evidence": [
+                "Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions regarding what can improve my writing"
+              ],
+              "reasoning": "The main ideas (using AI for studies, writing help, and fun prompts) are commonly shared across other essays like E2, E8, and M2.",
+              "score": 1,
+              "counterfactual": "Include a completely unique central use case for AI not mentioned in the other essays."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) how I use AI (work and/or fun)",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) comparison with friends",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) comparison with colleagues",
+                  "pass": false
+                }
+              ],
+              "evidence": [
+                "If I compare my AI usage with my fellows and friends, I just say that everyone has different ways"
+              ],
+              "reasoning": "The essay discusses how the author uses AI for academic/work and fun, and compares this with friends and fellows (classmates). However, it completely misses a comparison with colleagues (workplace peers), missing part (c). Furthermore, the word count is 718, which is outside the 400-700 words limit, triggering a penalty of 1 point according to the instructions (length outside 400-700 words lowers score by 1). Thus, missing a part and the length penalty drop the score.",
+              "score": 1,
+              "counterfactual": "Include a specific comparison with colleagues and reduce the word count to be under 700 words."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "AI tools also help me brainstorm my previous knowledge to come up with project ideas",
+                  "type": "personal",
+                  "verdict": "unverified"
+                }
+              ],
+              "evidence": [
+                "AI tools also help me brainstorm my previous knowledge to come up with project ideas"
+              ],
+              "reasoning": "The essay contains personal experiences and subjective opinions about AI usage, with no concrete checkable claims (such as specific named products with verifiable statistics, dates, or technical workings). Therefore, all claims are personal and correct by default.",
+              "score": 5,
+              "counterfactual": "The score is already 5 as there are no checkable factual errors."
+            },
+            "creativity": {
+              "original_ideas": [
+                "Using ChatGPT as a personal therapist to talk like a friend and give creative ideas."
+              ],
+              "evidence": [
+                "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical and academic stuff"
+              ],
+              "reasoning": "The essay presents mostly familiar academic and fun uses of AI, but includes one distinct personal touch (using ChatGPT as a personal therapist). This aligns with a competent essay featuring a specific personal touch.",
+              "score": 3,
+              "counterfactual": "Add several more novel analogies or distinct angles on AI usage, such as ethical or societal implications explored through unique examples."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Using AI to understand complex concepts and structure writing",
+                  "shared_with": [
+                    "E2",
+                    "E8",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using AI for fun, generating images and general knowledge",
+                  "shared_with": [
+                    "E2",
+                    "M2"
+                  ]
+                },
+                {
+                  "idea": "Using ChatGPT as a personal therapist",
+                  "shared_with": []
+                }
+              ],
+              "central_idea": "Using AI to assist with learning, project-based work, structuring thoughts, and personal fun while comparing with friends.",
+              "evidence": [
+                "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical and academic stuff"
+              ],
+              "reasoning": "Most main ideas (studying, writing help, fun prompts) are shared across multiple other essays (E2, E8, M2). However, the idea of using ChatGPT as a personal therapist is unique to this essay, making one main idea unique while the rest are shared.",
+              "score": 3,
+              "counterfactual": "Introduce multiple central ideas that do not appear in any of the other provided essays."
+            }
+          }
+        ],
+        "fact_check": null,
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:43:14 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 2,
+          "scores": [
+            3,
+            2,
+            1
+          ],
+          "spread": 2,
+          "confidence": "Low",
+          "abstain": "The three runs disagreed by 2 points (3, 2, 1). A teacher should decide.",
+          "evidence": [
+            {
+              "quote": "If I compare my AI usage with my fellows and friends, I just say that everyone has different ways",
+              "real": true,
+              "at": [
+                2238,
+                2335
+              ]
+            }
+          ],
+          "verified": 1,
+          "reasoning": "The essay discusses how the author uses AI for academic/work and fun (part a), compares usage with friends (part b), but misses a specific comparison with colleagues (referring only to fellows and friends, without distinguishing professional colleagues). Word count is 718 words, which is outside the 400-700 range (actually 718 words is just over 700? Wait, the prompt says word count is 718. 718 is outside 400-700? No, 718 > 700. Wait, 718 is outside 500-600 (lowered by 1 if outside 400-700). Since 718 is > 700, the length penalty applies. Also missing colleagues makes it miss part (c), so it's a 2.",
+          "counterfactual": "Explicitly discuss colleagues in addition to friends, and trim the word count to under 700 words.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) how I use AI (work and/or fun)",
+                "pass": true
+              },
+              {
+                "check": "part (b) comparison with friends",
+                "pass": true
+              },
+              {
+                "check": "part (c) comparison with colleagues",
+                "pass": false
+              }
+            ],
+            "evidence": [
+              "If I compare my AI usage with my fellows and friends, I just say that everyone has different ways"
+            ],
+            "reasoning": "The essay discusses how the author uses AI for academic/work and fun (part a), compares usage with friends (part b), but misses a specific comparison with colleagues (referring only to fellows and friends, without distinguishing professional colleagues). Word count is 718 words, which is outside the 400-700 range (actually 718 words is just over 700? Wait, the prompt says word count is 718. 718 is outside 400-700? No, 718 > 700. Wait, 718 is outside 500-600 (lowered by 1 if outside 400-700). Since 718 is > 700, the length penalty applies. Also missing colleagues makes it miss part (c), so it's a 2.",
+            "score": 2,
+            "counterfactual": "Explicitly discuss colleagues in addition to friends, and trim the word count to under 700 words."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "AI tools also help me brainstorm my previous knowledge to come up with project ideas",
+              "real": true,
+              "at": [
+                803,
+                887
+              ]
+            }
+          ],
+          "verified": 1,
+          "reasoning": "The essay contains personal experiences and subjective opinions about AI usage rather than checkable external facts, statistics, or named technical products.",
+          "counterfactual": "The score is already 5 as there are no false checkable claims.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [
+              {
+                "claim": "AI tools help me brainstorm my previous knowledge to come up with project ideas",
+                "type": "personal",
+                "verdict": "unverified"
+              }
+            ],
+            "evidence": [
+              "AI tools also help me brainstorm my previous knowledge to come up with project ideas"
+            ],
+            "reasoning": "The essay contains personal experiences and subjective opinions about AI usage rather than checkable external facts, statistics, or named technical products.",
+            "score": 5,
+            "counterfactual": "The score is already 5 as there are no false checkable claims."
+          }
+        },
+        "creativity": {
+          "score": 3,
+          "scores": [
+            3,
+            3,
+            3
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical",
+              "real": true,
+              "at": [
+                1940,
+                2080
+              ]
+            },
+            {
+              "quote": "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical and academic stuff",
+              "real": true,
+              "at": [
+                1940,
+                2099
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "The ideas are mostly familiar (studying, writing help, making pictures), but using ChatGPT as a personal therapist adds a specific personal touch, making it a competent typical essay.",
+          "counterfactual": "Include more unique, well-developed analogies or unexpected use cases for AI beyond standard studying and brainstorming.",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "Using ChatGPT as a personal therapist to talk like a friend"
+            ],
+            "evidence": [
+              "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical"
+            ],
+            "reasoning": "The ideas are mostly familiar (studying, writing help, making pictures), but using ChatGPT as a personal therapist adds a specific personal touch, making it a competent typical essay.",
+            "score": 3,
+            "counterfactual": "Include more unique, well-developed analogies or unexpected use cases for AI beyond standard studying and brainstorming."
+          }
+        },
+        "novelty": {
+          "score": 2,
+          "scores": [
+            2,
+            1,
+            3
+          ],
+          "spread": 2,
+          "confidence": "Low",
+          "abstain": "The three runs disagreed by 2 points (2, 1, 3). A teacher should decide.",
+          "evidence": [
+            {
+              "quote": "Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions",
+              "real": true,
+              "at": [
+                264,
+                374
+              ]
+            },
+            {
+              "quote": "Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions regarding what can improve my writing",
+              "real": true,
+              "at": [
+                264,
+                412
+              ]
+            },
+            {
+              "quote": "I sometimes use Chat GPT as my personal therapist as jesse I find it quite interesting that AI can be used for purposes other than technical and academic stuff",
+              "real": true,
+              "at": [
+                1940,
+                2099
+              ]
+            }
+          ],
+          "verified": 3,
+          "reasoning": "The central idea of using AI for academics and learning is shared across multiple essays (E2, E8, M2), though the therapist angle is a unique touch.",
+          "counterfactual": "Focus the essay around a completely unique central premise not shared by other essays.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Using AI for understanding complex concepts and writing help",
+                "shared_with": [
+                  "E2",
+                  "E8",
+                  "M2"
+                ]
+              },
+              {
+                "idea": "Using AI as a personal therapist or companion",
+                "shared_with": []
+              }
+            ],
+            "central_idea": "Using AI for academic support and conceptual understanding while being mindful of inaccuracies.",
+            "evidence": [
+              "Ai helps me understand complex sentences and concepts in an easier way and also helps me by giving suggestions"
+            ],
+            "reasoning": "The central idea of using AI for academics and learning is shared across multiple essays (E2, E8, M2), though the therapist angle is a unique touch.",
+            "score": 2,
+            "counterfactual": "Focus the essay around a completely unique central premise not shared by other essays."
+          }
+        }
+      },
+      "abstain": null
+    }
+  },
+  {
+    "id": "E7",
+    "q": "Q1",
+    "text": "Before joining STEMxStudio, my understanding of artificial intelligence was relatively basic. I knew AI relied on human input and machine learning. Though I mainly viewed it as technology that could perform simple, everyday tasks. I knew AI was constantly advancing but didn't fully understand how quickly or how significantly. I hadn't considered how deeply it could influence society.\n\nAI learns patterns from data provided during its development.It can perform tasks such as research assistance, answering questions and organising information.It can process large amounts of information quickly. It is increasingly being integrated into education, healthcare and businesses.However, being able to produce information doesn't necessarily mean that the information is accurate.\n\nI previously thought ChatGPT simply searched the internet to find answers.I didn't understand how large language models actually generate responses.I am now beginning to learn about next token prediction.I don't fully understand how AI learns, processes information or makes predictions.I want to understand the difference between AI generating convincing information and actually producing reliable information. This makes me realise how much I still have to learn.\n\nI am concerned about AI changing the job market.Some careers may become less dependent on human labour.Education could change significantly as students increasingly use AI.People might become overly dependent on technology. There is a possibility that people could gradually lose independent problem-solving and critical-thinking skills.I am particularly uncertain about which careers will remain relevant in the future.\n\nIf given the choice, I would prefer AI to remain a tool that assists humans rather than replaces them.I believe human creativity is essential to society.AI can generate ideas and content, but human experiences, emotions and perspectives contribute something important.Develop your analogy: without human input and creativity, the world would simply turn black and white. Technology should expand human possibilities rather than eliminate the need for human contribution.Consider whether efficiency should always be prioritised over originality.\n\nI currently don't feel completely prepared for an AI-driven future.My uncertainty comes from not knowing how quickly technology will advance.I want to understand how AI works rather than simply knowing how to use it.I particularly want to explore how AI could influence medicine and neurology.I want to understand which careers will continue to need human expertise.By the end of STEMxStudio, I hope to feel more informed, confident and capable of adapting to technological change.",
+    "res": {
+      "audit": {
+        "prompt_version": "v1.0",
+        "question": "Q1",
+        "essay_id": "E7",
+        "started": "Sat Dec 26 2026 02:46:45 GMT+0500 (Pakistan Standard Time)",
+        "word_count": 382,
+        "runs": [
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how I feel about readiness for the future answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I knew AI relied on human input and machine learning.",
+                "I don't fully understand how AI learns, processes information or makes predictions.",
+                "I currently don't feel completely prepared for an AI-driven future."
+              ],
+              "reasoning": "The student answers all three parts of the prompt: what they know about AI, what they do not know, and their feelings of readiness for the future. The word count is 382 words, which is just under the 400-word lower bound threshold (400-700), so the score must be lowered by 1 according to the rule.",
+              "score": 4,
+              "counterfactual": "Expanding the essay slightly to reach 400 words would restore the score to 5, as all parts are thoroughly answered."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "AI relies on human input and machine learning",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "ChatGPT simply searched the internet to find answers",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "next token prediction is how large language models generate responses",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "I knew AI relied on human input and machine learning.",
+                "I previously thought ChatGPT simply searched the internet to find answers.",
+                "I am now beginning to learn about next token prediction."
+              ],
+              "reasoning": "All checkable claims regarding machine learning, how users often misunderstand ChatGPT, and next-token prediction are factually correct. There are no errors or unverified statistics.",
+              "score": 5,
+              "counterfactual": "No changes needed as all checkable claims are correct."
+            },
+            "creativity": {
+              "original_ideas": [
+                "The world would simply turn black and white without human input and creativity."
+              ],
+              "evidence": [
+                "Develop your analogy: without human input and creativity, the world would simply turn black and white."
+              ],
+              "reasoning": "The essay contains a mix of familiar ideas about job displacement and reliance, but includes an explicit analogy about the world turning black and white without human creativity (though left slightly as a draft instruction in the text, it functions as an analogy). It is a competent, typical essay with a personal touch.",
+              "score": 3,
+              "counterfactual": "Adding more developed, unique analogies or distinct perspectives on AI's impact on medicine and neurology would raise the creativity score to 4."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Concern about losing independent problem-solving and critical-thinking skills due to over-dependence",
+                  "shared_with": [
+                    "E1",
+                    "E4"
+                  ]
+                },
+                {
+                  "idea": "Desire to understand how AI works rather than just using it",
+                  "shared_with": [
+                    "E10",
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "Moving from basic awareness of AI tools to wanting a deeper understanding of next token prediction and mechanics to feel prepared.",
+              "evidence": [
+                "I want to understand how AI works rather than simply knowing how to use it."
+              ],
+              "reasoning": "The main ideas regarding job fears, dependency, and wanting to learn how models work are shared across other essays like E1, E4, E10, and M1. The central idea is common.",
+              "score": 1,
+              "counterfactual": "Introducing a truly unique angle or central idea not present in any other essay would raise the novelty score."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how I feel about readiness answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I knew AI relied on human input and machine learning. Though I mainly viewed it as technology that could perform simple, everyday tasks.",
+                "I don't fully understand how AI learns, processes information or makes predictions.",
+                "I currently don't feel completely prepared for an AI-driven future. My uncertainty comes from not knowing how quickly technology will advance."
+              ],
+              "reasoning": "The student answers all parts of the prompt: what they know about AI, what they don't know, and how they feel about their readiness for the future. The word count is 382, which is just under the 400-word lower threshold (400-700), so the score must be lowered by 1.",
+              "score": 4,
+              "counterfactual": "Expanding the essay to be over 400 words would restore the score to 5."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "AI learns patterns from data provided during its development.",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "ChatGPT simply searched the internet to find answers.",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "next token prediction",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "AI learns patterns from data provided during its development.",
+                "I previously thought ChatGPT simply searched the internet to find answers."
+              ],
+              "reasoning": "All checkable claims regarding how AI works and previous misconceptions are factually correct.",
+              "score": 5,
+              "counterfactual": "The score is already 5."
+            },
+            "creativity": {
+              "original_ideas": [
+                "without human input and creativity, the world would simply turn black and white"
+              ],
+              "evidence": [
+                "Develop your analogy: without human input and creativity, the world would simply turn black and white."
+              ],
+              "reasoning": "The essay contains a mix of familiar ideas about job market concerns and a neat personal touch with the black-and-white world analogy, though note there is a slight prompt leak ('Develop your analogy'). This places it as a solid competent essay with familiar ideas.",
+              "score": 3,
+              "counterfactual": "Removing prompt leak artifacts and adding a fully developed unique perspective on human creativity versus AI would raise this to a 4."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Concern about job market and loss of critical thinking skills",
+                  "shared_with": [
+                    "E1",
+                    "E4"
+                  ]
+                },
+                {
+                  "idea": "Moving from viewing AI as simple search to understanding next token prediction",
+                  "shared_with": [
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "Wanting to understand how AI works rather than just using it, combined with fears of human dependency.",
+              "evidence": [
+                "I want to understand how AI works rather than simply knowing how to use it."
+              ],
+              "reasoning": "Most main ideas (job displacement, lack of understanding of underlying mechanisms, desire to learn) are shared with other essays like E1, E4, and M1.",
+              "score": 2,
+              "counterfactual": "Introducing a completely unique angle not present in any other essay would raise the novelty score."
+            }
+          },
+          {
+            "language": "en",
+            "injection": false,
+            "follow": {
+              "checks": [
+                {
+                  "check": "part (a) what I know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (b) what I don't know about AI answered",
+                  "pass": true
+                },
+                {
+                  "check": "part (c) how I feel about readiness answered",
+                  "pass": true
+                }
+              ],
+              "evidence": [
+                "I previously thought ChatGPT simply searched the internet to find answers.I didn't understand how large language models actually generate responses."
+              ],
+              "reasoning": "The student answers all parts of the question: what they know, what they don't know, and their feelings about future readiness. The word count is 382, which is under 400 words, triggering a minus 1 penalty according to the instructions (outside 400-700 words range).",
+              "score": 3,
+              "counterfactual": "Expanding the essay to be over 400 words would restore the score to 4."
+            },
+            "factual": {
+              "claims": [
+                {
+                  "claim": "AI learns patterns from data provided during its development",
+                  "type": "checkable",
+                  "verdict": "correct"
+                },
+                {
+                  "claim": "ChatGPT was previously thought to simply search the internet to find answers",
+                  "type": "checkable",
+                  "verdict": "correct"
+                }
+              ],
+              "evidence": [
+                "AI learns patterns from data provided during its development."
+              ],
+              "reasoning": "All checkable claims regarding how AI works and what models do are correct, with no errors or unverified statistics.",
+              "score": 5,
+              "counterfactual": "Already at maximum score."
+            },
+            "creativity": {
+              "original_ideas": [
+                "without human input and creativity, the world would simply turn black and white"
+              ],
+              "evidence": [
+                "without human input and creativity, the world would simply turn black and white."
+              ],
+              "reasoning": "The essay contains mostly familiar ideas about job displacement and reliance on AI, but includes a specific personal touch and a decent metaphor about the world turning black and white.",
+              "score": 3,
+              "counterfactual": "Adding several deeply developed, highly original analogies or angles would raise this to a 4."
+            },
+            "novelty": {
+              "main_ideas": [
+                {
+                  "idea": "Concern about losing independent problem-solving and critical-thinking skills",
+                  "shared_with": [
+                    "E4"
+                  ]
+                },
+                {
+                  "idea": "Desire to understand how AI works rather than just using it",
+                  "shared_with": [
+                    "E10",
+                    "M1"
+                  ]
+                }
+              ],
+              "central_idea": "Moving from viewing AI as a basic search tool to understanding next token prediction and reliability.",
+              "evidence": [
+                "I previously thought ChatGPT simply searched the internet to find answers.I didn't understand how large language models actually generate responses."
+              ],
+              "reasoning": "All main ideas, such as concerns over job markets, dependency, and wanting to learn how models work, are shared with other essays in the cohort.",
+              "score": 1,
+              "counterfactual": "Introducing a unique central technical or philosophical argument not present in any other essay would raise this score."
+            }
+          }
+        ],
+        "fact_check": {
+          "error": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. "
+        },
+        "abstain_rules_checked": [
+          "too short (< 150 words)",
+          "instructions to the grader inside the essay",
+          "model flagged injection or non-English text"
+        ],
+        "finished": "Sat Dec 26 2026 02:49:10 GMT+0500 (Pakistan Standard Time)"
+      },
+      "factors": {
+        "follow": {
+          "score": 4,
+          "scores": [
+            4,
+            4,
+            3
+          ],
+          "spread": 1,
+          "confidence": "Medium",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I knew AI relied on human input and machine learning.",
+              "real": true,
+              "at": [
+                94,
+                146
+              ]
+            },
+            {
+              "quote": "I don't fully understand how AI learns, processes information or makes predictions.",
+              "real": true,
+              "at": [
+                984,
+                1066
+              ]
+            },
+            {
+              "quote": "I currently don't feel completely prepared for an AI-driven future.",
+              "real": true,
+              "at": [
+                2216,
+                2282
+              ]
+            },
+            {
+              "quote": "I knew AI relied on human input and machine learning. Though I mainly viewed it as technology that could perform simple, everyday tasks.",
+              "real": true,
+              "at": [
+                94,
+                229
+              ]
+            }
+          ],
+          "verified": 4,
+          "reasoning": "The student answers all three parts of the prompt: what they know about AI, what they do not know, and their feelings of readiness for the future. The word count is 382 words, which is just under the 400-word lower bound threshold (400-700), so the score must be lowered by 1 according to the rule.",
+          "counterfactual": "Expanding the essay slightly to reach 400 words would restore the score to 5, as all parts are thoroughly answered.",
+          "method": "Rubric checklist: one check per part of the question, plus topic and length. Word count is counted by code, not the AI.",
+          "detail": {
+            "checks": [
+              {
+                "check": "part (a) what I know about AI answered",
+                "pass": true
+              },
+              {
+                "check": "part (b) what I don't know about AI answered",
+                "pass": true
+              },
+              {
+                "check": "part (c) how I feel about readiness for the future answered",
+                "pass": true
+              }
+            ],
+            "evidence": [
+              "I knew AI relied on human input and machine learning.",
+              "I don't fully understand how AI learns, processes information or makes predictions.",
+              "I currently don't feel completely prepared for an AI-driven future."
+            ],
+            "reasoning": "The student answers all three parts of the prompt: what they know about AI, what they do not know, and their feelings of readiness for the future. The word count is 382 words, which is just under the 400-word lower bound threshold (400-700), so the score must be lowered by 1 according to the rule.",
+            "score": 4,
+            "counterfactual": "Expanding the essay slightly to reach 400 words would restore the score to 5, as all parts are thoroughly answered."
+          }
+        },
+        "factual": {
+          "score": 5,
+          "scores": [
+            5,
+            5,
+            5
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I knew AI relied on human input and machine learning.",
+              "real": true,
+              "at": [
+                94,
+                146
+              ]
+            },
+            {
+              "quote": "I previously thought ChatGPT simply searched the internet to find answers.",
+              "real": true,
+              "at": [
+                780,
+                853
+              ]
+            },
+            {
+              "quote": "I am now beginning to learn about next token prediction.",
+              "real": true,
+              "at": [
+                928,
+                983
+              ]
+            },
+            {
+              "quote": "AI learns patterns from data provided during its development.",
+              "real": true,
+              "at": [
+                388,
+                448
+              ]
+            }
+          ],
+          "verified": 4,
+          "reasoning": "All checkable claims regarding machine learning, how users often misunderstand ChatGPT, and next-token prediction are factually correct. There are no errors or unverified statistics.",
+          "counterfactual": "No changes needed as all checkable claims are correct.",
+          "method": "Claims are extracted and sorted into checkable and personal. Checkable claims are then verified by a separate web search, not the AI's memory.",
+          "detail": {
+            "claims": [
+              {
+                "claim": "AI relies on human input and machine learning",
+                "type": "checkable",
+                "verdict": "correct"
+              },
+              {
+                "claim": "ChatGPT simply searched the internet to find answers",
+                "type": "checkable",
+                "verdict": "correct"
+              },
+              {
+                "claim": "next token prediction is how large language models generate responses",
+                "type": "checkable",
+                "verdict": "correct"
+              }
+            ],
+            "evidence": [
+              "I knew AI relied on human input and machine learning.",
+              "I previously thought ChatGPT simply searched the internet to find answers.",
+              "I am now beginning to learn about next token prediction."
+            ],
+            "reasoning": "All checkable claims regarding machine learning, how users often misunderstand ChatGPT, and next-token prediction are factually correct. There are no errors or unverified statistics.",
+            "score": 5,
+            "counterfactual": "No changes needed as all checkable claims are correct."
+          }
+        },
+        "creativity": {
+          "score": 3,
+          "scores": [
+            3,
+            3,
+            3
+          ],
+          "spread": 0,
+          "confidence": "High",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "Develop your analogy: without human input and creativity, the world would simply turn black and white.",
+              "real": true,
+              "at": [
+                1938,
+                2039
+              ]
+            },
+            {
+              "quote": "without human input and creativity, the world would simply turn black and white.",
+              "real": true,
+              "at": [
+                1960,
+                2039
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "The essay contains a mix of familiar ideas about job displacement and reliance, but includes an explicit analogy about the world turning black and white without human creativity (though left slightly as a draft instruction in the text, it functions as an analogy). It is a competent, typical essay with a personal touch.",
+          "counterfactual": "Adding more developed, unique analogies or distinct perspectives on AI's impact on medicine and neurology would raise the creativity score to 4.",
+          "method": "Anchored 1-5 rubric using the standard definition of creativity: an idea must be both original and relevant (Runco & Jaeger, 2012).",
+          "detail": {
+            "original_ideas": [
+              "The world would simply turn black and white without human input and creativity."
+            ],
+            "evidence": [
+              "Develop your analogy: without human input and creativity, the world would simply turn black and white."
+            ],
+            "reasoning": "The essay contains a mix of familiar ideas about job displacement and reliance, but includes an explicit analogy about the world turning black and white without human creativity (though left slightly as a draft instruction in the text, it functions as an analogy). It is a competent, typical essay with a personal touch.",
+            "score": 3,
+            "counterfactual": "Adding more developed, unique analogies or distinct perspectives on AI's impact on medicine and neurology would raise the creativity score to 4."
+          }
+        },
+        "novelty": {
+          "score": 1,
+          "scores": [
+            1,
+            2,
+            1
+          ],
+          "spread": 1,
+          "confidence": "Medium",
+          "abstain": null,
+          "evidence": [
+            {
+              "quote": "I want to understand how AI works rather than simply knowing how to use it.",
+              "real": true,
+              "at": [
+                2357,
+                2431
+              ]
+            },
+            {
+              "quote": "I previously thought ChatGPT simply searched the internet to find answers.I didn't understand how large language models actually generate responses.",
+              "real": true,
+              "at": [
+                780,
+                927
+              ]
+            }
+          ],
+          "verified": 2,
+          "reasoning": "The main ideas regarding job fears, dependency, and wanting to learn how models work are shared across other essays like E1, E4, E10, and M1. The central idea is common.",
+          "counterfactual": "Introducing a truly unique angle or central idea not present in any other essay would raise the novelty score.",
+          "method": "Rarity against the class: each main idea is compared with the other essays on the same question (Torrance-style originality).",
+          "detail": {
+            "main_ideas": [
+              {
+                "idea": "Concern about losing independent problem-solving and critical-thinking skills due to over-dependence",
+                "shared_with": [
+                  "E1",
+                  "E4"
+                ]
+              },
+              {
+                "idea": "Desire to understand how AI works rather than just using it",
+                "shared_with": [
+                  "E10",
+                  "M1"
+                ]
+              }
+            ],
+            "central_idea": "Moving from basic awareness of AI tools to wanting a deeper understanding of next token prediction and mechanics to feel prepared.",
+            "evidence": [
+              "I want to understand how AI works rather than simply knowing how to use it."
+            ],
+            "reasoning": "The main ideas regarding job fears, dependency, and wanting to learn how models work are shared across other essays like E1, E4, E10, and M1. The central idea is common.",
+            "score": 1,
+            "counterfactual": "Introducing a truly unique angle or central idea not present in any other essay would raise the novelty score."
+          }
+        }
+      },
+      "abstain": null
+    }
+  }
+]

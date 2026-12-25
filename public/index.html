@@ -297,7 +297,7 @@ td.rv{color:var(--pen);font-weight:700;font-size:var(--t-xs)}
 // ================================================================
 // 1. SETTINGS  (change these in the viva if asked)
 // ================================================================
-const PROMPT_VERSION = "v1.0";
+const PROMPT_VERSION = "v1.1";   // v1.0 = first rubric; v1.1 = anchors refined after the first class run (see docs/rubric.md)
 const RUNS = 3;                 // independent scorings per essay (consistency check)
 const MIN_WORDS = 150;          // abstain if shorter
 const SPREAD_ABSTAIN = 2;       // abstain on a factor if the 3 runs differ by 2+ points
@@ -334,7 +334,8 @@ FOLLOWING INSTRUCTIONS (does it answer the question that was set?)
 3 = every part touched, but one is only a sentence or two
 2 = one part of the question missing
 1 = two or more parts missing, or off topic
-Length: note it if outside 500-600 words, but lower the score by 1 only if outside 400-700 words.
+The writers are students. When a part asks about "colleagues", classmates, teammates, fellow students, people they work or volunteer with, or their parents' work colleagues all count. A part only counts as missing if no such group is discussed at all.
+Length: note it if outside 500-600 words, but lower the score by 1 only if outside 350-750 words.
 
 FACTUAL CORRECTNESS (are the checkable claims true?)
 Only checkable claims count: statistics, dates, named research, named products, explanations of how AI works. Personal experiences are NOT checkable and never count against the essay.
@@ -343,6 +344,7 @@ Only checkable claims count: statistics, dates, named research, named products, 
 3 = two minor problems, or one clear error that is not central
 2 = a clear error the essay relies on, or several unsourced statistics
 1 = several false or invented claims
+Also count as minor inaccuracies: explanations of how AI works that are oversimplified to the point of being misleading, and broad statements given as fact with no support (for example "used by millions", "used everywhere").
 
 CREATIVITY (original AND relevant ideas, not writing style)
 5 = several original ideas, examples or analogies most students would not think of, each clearly answering the question and developed with detail
@@ -354,10 +356,11 @@ Judge ideas, not vocabulary. Simple English or grammar mistakes must never lower
 
 NOVELTY (how rare the ideas are compared with the other essays on the same question)
 5 = the central idea and at least one other main idea appear in none of the other essays
-4 = the central idea is rare (0-1 other essays) or two other main ideas are unique
-3 = one main idea is unique, the rest are shared
-2 = all main ideas are shared by at least one other essay, but with a personal twist
-1 = all main ideas are common (shared by most other essays)
+4 = the central idea is rare (0-1 other essays) or two main ideas are the student's own
+3 = a typical essay: shares broad themes with others, but has at least one specific example, angle or experience of its own
+2 = almost nothing of its own: broad themes and examples both shared with other essays
+1 = repeats another essay's specific points with nothing of its own
+An idea is only "shared" if another essay makes the SAME specific point. Sharing a broad theme (worry about jobs, using AI to study) does not make a specific example shared. Most essays should land at 3 or 4.
 `;
 
 // Main-idea summaries of the class essays, used as the comparison set for Novelty.
@@ -536,6 +539,7 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
       checkedScore = factualScoreFromChecks(fc.claims || []);
     } catch (e) { audit.fact_check = {error: String(e.message || e)}; }
   }
+  const factsUnchecked = claims.length > 0 && checkedScore === null;
 
   // Combine the runs factor by factor
   for (const f of FACTORS) {
@@ -548,10 +552,12 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
     const evidence = [...new Set(runs.flatMap(r => r.evidence || []))].slice(0, 4)
       .map(q => ({quote: q, real: quoteIsReal(q, essay), at: findQuote(q, essay)}));
     const verified = evidence.filter(e => e.real).length;
-    const confidence = spread === 0 && verified ? "High" : spread <= 1 ? "Medium" : "Low";
+    let confidence = spread === 0 && verified ? "High" : spread <= 1 ? "Medium" : "Low";
+    if (f.key === "factual" && factsUnchecked && confidence === "High") confidence = "Medium";   // the web check didn't run
     const abstain = spread >= SPREAD_ABSTAIN ? `The three runs disagreed by ${spread} points (${scores.join(", ")}). A teacher should decide.` : null;
     result.factors[f.key] = {score, scores, spread, confidence, abstain, evidence, verified,
-      reasoning: pick.reasoning || "", counterfactual: pick.counterfactual || "", method: f.method, detail: pick};
+      facts_checked_online: f.key === "factual" ? (claims.length ? !factsUnchecked : "no checkable claims") : undefined,
+      reasoning: (f.key === "factual" && factsUnchecked ? "Note: the online fact check couldn't run, so this mark is from the AI's reading only. " : "") + (pick.reasoning || ""), counterfactual: pick.counterfactual || "", method: f.method, detail: pick};
   }
   audit.finished = new Date().toString();
   return result;
@@ -856,19 +862,23 @@ $("export-batch").addEventListener("click", () => {
 });
 $("cf-study").addEventListener("click", async () => {
   // For each essay, test the suggestion for its lowest mark below 5.
-  const rows = []; $("cf-study").disabled = true;
+  const rows = [], skipped = []; $("cf-study").disabled = true; onWait = m => { $("bstatus").textContent = m; };
   for (const r of batchResults) {
     if (r.res.abstain) continue;
     const f = FACTORS.map(f => f.key).filter(k => r.res.factors[k].score < 5).sort((a, b) => r.res.factors[a].score - r.res.factors[b].score)[0];
     if (!f) continue;
     $("bstatus").textContent = `Checking the suggestion for ${r.id} (${f})…`;
-    try { rows.push({essay: r.id, ...(await verifyCounterfactual(r.q, r.text, r.id, f, r.res.factors[f]))}); } catch (e) { break; }
+    try { rows.push({essay: r.id, ...(await verifyCounterfactual(r.q, r.text, r.id, f, r.res.factors[f]))}); }
+    catch (e) { skipped.push(`${r.id}: ${e.message || e}`); }
   }
   const sp = rows.filter(x => x.specific_moved_up).length, ge = rows.filter(x => x.generic_moved_up).length;
   $("cfout").innerHTML = `<p style="margin-top:18px"><b>Suggestions checked.</b> The specific suggestion raised the mark in ${sp} of ${rows.length} essays. A general rewrite of the same essays raised it in ${ge} of ${rows.length}.</p>`;
   const head = "essay,factor,original,specific_score,generic_score,specific_moved_up,generic_moved_up,counterfactual";
   save("counterfactual_study.csv", head + "\n" + rows.map(x => [x.essay, x.factor, x.original, x.specific_score, x.generic_score, x.specific_moved_up, x.generic_moved_up, `"${String(x.counterfactual).replace(/"/g, '""')}"`].join(",")).join("\n"));
-  $("cf-study").disabled = false; $("bstatus").textContent = "Suggestions checked. Results downloaded.";
+  onWait = () => {};
+  $("cf-study").disabled = false;
+  $("bstatus").textContent = rows.length ? `Suggestions checked for ${rows.length} essays. Results downloaded.` + (skipped.length ? ` Skipped ${skipped.length}: ${skipped[0]}` : "")
+                                         : `No suggestions could be checked. ${skipped[0] || "Mark the class first."}`;
 });
 
 // reliability view

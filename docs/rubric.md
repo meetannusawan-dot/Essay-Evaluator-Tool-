@@ -2,7 +2,21 @@
 
 Each factor is specified to the same six-part standard: construct, sub-criteria, anchored 1-5 scale, validation result against humans, named failure modes, and abstain rules. The scale matches the human gold set (scores out of 5).
 
-Validation numbers are filled in from `results/agreement.csv` after each run. "Before" is the Week 3 system (letter grades, strict pass/fail checks); "after" is this anchored version.
+Validation numbers are filled in from `results/agreement.csv` after each run. Three stages:
+- **Week 3:** letter grades, strict pass/fail checks.
+- **v1.0 (first run of this tool, 26 Dec):** anchored 1-5 scale. Only 6 of 12 teacher-scored essays finished before Google's free rate limit stopped the run, and the online fact check failed on 5 of them. Results in `results/run1_v1.0_partial_audit.json`. Small sample, so treat these as directional.
+- **v1.1 (anchors refined from what v1.0 got wrong):** see `results/agreement.csv` after the full run.
+
+### What v1.0 got wrong, and the v1.1 change (anchor refinement)
+
+| Factor | v1.0 on 6 essays (QWK, exact, mean AI vs teachers) | Pattern | v1.1 change |
+|---|---|---|---|
+| Following instructions | 0.00, 2/6, 3.83 vs 4.00 | On Q2 the AI said "comparison with colleagues" was missing because students wrote about "fellows" or classmates (E2, E5 got 2; teachers gave 4). It also took a point off E5 (718 words) and E7 (382 words); teachers didn't. | Classmates, teammates, fellow students and parents' colleagues count as "colleagues". Length penalty only outside 350-750 words. |
+| Factual correctness | 0.00, 1/6, 5.00 vs 3.83 | AI gave 5 to every essay. Teachers marked down oversimplified explanations of how AI works and unsupported generalisations. The web fact check also failed (rate limit), so nothing could pull marks down. | Oversimplified or misleading explanations and unsupported generalisations count as minor inaccuracies. If the web check fails, confidence is capped at Medium and the reasoning says so. |
+| Creativity | 0.20, 2/6, 3.17 vs 3.50 | Close: every essay within 1 point of the teachers. | No change. |
+| Novelty | 0.19, 1/6, 2.00 vs 3.50 | Much too harsh: it counted an idea as "shared" whenever another essay had the same broad theme, so most essays got 1 or 2. 3 of 6 essays were handed back because the runs disagreed by 2. | "Shared" now means the same specific point, not the same broad theme. 3 is re-anchored as the typical essay with one angle of its own. |
+
+**Caution (also for slide 11):** v1.1 was tuned by looking at the same essays it is then tested on. That can make the "after" numbers look better than they would on new essays. A fair test needs essays the rubric has never seen.
 
 ---
 
