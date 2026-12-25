@@ -836,7 +836,8 @@ $("go-batch").addEventListener("click", async () => {
       try {
         out[i] = {...e, res: await scoreEssay(e.q, e.text, e.id, () => {})};
         const order = new Map(all.map((x, k) => [x.id + "|" + x.text, k]));
-        batchResults = [...batchResults.filter(r => !out.includes(r)), out[i]].sort((x, y) => order.get(x.id + "|" + x.text) - order.get(y.id + "|" + y.text));
+        batchResults = [...kept.values(), ...out.filter(Boolean)].filter(r => order.has(r.id + "|" + r.text))
+          .sort((x, y) => order.get(x.id + "|" + x.text) - order.get(y.id + "|" + y.text));
         drawBatch();
         $("bstatus").textContent = `Marked ${batchResults.length} of ${all.length} essays…`;
       } catch (err) { failed = `Stopped at ${e.id}: ${err.message || err}`; }
