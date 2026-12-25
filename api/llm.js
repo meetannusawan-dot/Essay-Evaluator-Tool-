@@ -40,14 +40,14 @@ async function callGemini(prompt, json, search) {
         const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
           {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body), signal: AbortSignal.timeout(45000)});
         return r;
-      } catch (e) { return {ok: false, status: 503, json: async () => ({error: {message: `${model} took too long (try again later)`}})}; }
+      } catch (e) { return {ok: false, status: 503, json: async () => ({error: {message: `${model} timed out`}})}; }
     };
     let r = await send(), data = await r.json();
     if (!r.ok && /thinking/i.test(data.error?.message || "")) {             // model doesn't take this setting
       delete body.generationConfig.thinkingConfig; r = await send(); data = await r.json();
     }
     for (const wait of [2000]) {                                            // busy: wait and retry once
-      if (r.ok || !busy(r.status, data.error?.message)) break;
+      if (r.ok || !busy(r.status, data.error?.message) || /timed out/.test(data.error?.message || "")) break;
       await sleep(wait); r = await send(); data = await r.json();
     }
     if (r.ok) {
@@ -55,7 +55,7 @@ async function callGemini(prompt, json, search) {
       return {text, model, searched: !!search};
     }
     lastError = data.error?.message || `Gemini error ${r.status}`;
-    if (!gone(r.status, lastError) && !busy(r.status, lastError)) break;    // a real error: stop. Retired or busy: next model
+    if (!gone(r.status, lastError) && !busy(r.status, lastError) && !/timed out/.test(lastError)) break;    // a real error: stop. Retired or busy: next model
   }
   throw new Error(lastError);
 }
