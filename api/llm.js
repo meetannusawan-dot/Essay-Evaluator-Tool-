@@ -18,7 +18,7 @@ function extractJSON(text) {
 }
 
 async function callGemini(prompt, json, search) {
-  const key = process.env.GEMINI_API_KEY;
+  const key = (process.env.GEMINI_API_KEY || "").trim().replace(/^["']|["']$/g, "");
   if (!key) throw new Error("GEMINI_API_KEY is not set on the server.");
   const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
   const body = {contents: [{role: "user", parts: [{text: prompt}]}], generationConfig: {temperature: 0.3}};
@@ -33,7 +33,7 @@ async function callGemini(prompt, json, search) {
 }
 
 async function callAnthropic(prompt, json, search) {
-  const key = process.env.ANTHROPIC_API_KEY;
+  const key = (process.env.ANTHROPIC_API_KEY || "").trim().replace(/^["']|["']$/g, "");
   if (!key) throw new Error("ANTHROPIC_API_KEY is not set on the server.");
   const model = process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
   const body = {model, max_tokens: 4000, temperature: 0.3, messages: [{role: "user", content: prompt}]};

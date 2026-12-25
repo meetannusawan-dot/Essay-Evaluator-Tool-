@@ -773,7 +773,7 @@ $("go").addEventListener("click", async () => {
     last.essay = essay; last.question = $("q").value; focused = null; render(last);
     if ($("page").getBoundingClientRect().top < 0) $("page").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
   } catch (e) {
-    $("sheet").innerHTML = `<div class="sheet-in stop"><h2>Couldn't mark this essay</h2><p>${esc(e.message || e)}</p><p class="mute">Check your internet connection and press Mark this essay again.</p></div>`;
+    $("sheet").innerHTML = `<div class="sheet-in stop"><h2>Couldn't mark this essay</h2><p>${esc(e.message || e)}</p><p class="mute">${/api key|API_KEY/i.test(e.message || "") ? "The AI key saved on the server isn't working. Whoever set up this site needs to check the key in Vercel's settings." : "Check your internet connection and press Mark this essay again."}</p></div>`;
   }
   b.disabled = false; b.textContent = "Mark this essay";
 });
