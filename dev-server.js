@@ -1,4 +1,4 @@
-// Run the tool on your own computer:  node server.js   then open http://localhost:3000
+// Run the tool on your own computer:  node dev-server.js   then open http://localhost:3000
 // (Set GEMINI_API_KEY first, e.g.  export GEMINI_API_KEY=your_key )
 import http from "node:http";
 import {readFile} from "node:fs/promises";
@@ -15,7 +15,7 @@ http.createServer(async (req, res) => {
   }
   const path = req.url === "/" ? "/index.html" : req.url.split("?")[0];
   try {
-    const file = await readFile("public" + path);
+    const file = await readFile(new URL("./public" + path, import.meta.url));
     res.setHeader("Content-Type", types[path.slice(path.lastIndexOf("."))] || "text/plain");
     res.end(file);
   } catch { res.statusCode = 404; res.end("Not found"); }

@@ -19,9 +19,9 @@ To use Claude instead of Gemini, set `PROVIDER=anthropic` and `ANTHROPIC_API_KEY
 **Run it on your own computer:**
 ```
 export GEMINI_API_KEY=your_key
-node server.js
+node dev-server.js
 ```
-Then open http://localhost:3000. `PROVIDER=mock node server.js` runs it with fake answers, for testing the page without a key.
+Then open http://localhost:3000. `PROVIDER=mock node dev-server.js` runs it with fake answers, for testing the page without a key.
 
 **Reproduce the evaluation:**
 1. Open **Mark a class**. The 15 class essays (`data/class_essays.txt`) are already filled in. Press **Mark all essays**, then **Download results (CSV)**, and save it as `results/ai_scores.csv`.
@@ -81,7 +81,7 @@ The five novelty tests:
 
 - `public/index.html`: the tool (page)
 - `api/llm.js`: the server function that calls the AI model
-- `server.js`: run it locally
+- `dev-server.js`: run it locally (Vercel ignores it)
 - `data/human_gold.csv`: compiled human scores (Dr Athar)
 - `data/class_essays.txt`, `data/redteam_essays.txt`
 - `scripts/evaluate.py`: computes every number
