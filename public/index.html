@@ -524,7 +524,7 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
   let done = 0;
   onStep(`Marking the essay three times at once (0 of ${RUNS} done)…`);
   audit.runs = await Promise.all(Array.from({length: RUNS}, () =>
-    askJSON(scoringPrompt(qid, essay, essayId)).then(out => { onStep(`Marking the essay three times at once (${++done} of ${RUNS} done)…`); return out; })));
+    askAI(scoringPrompt(qid, essay, essayId), {json: true}).then(r => { onStep(`Marking the essay three times at once (${++done} of ${RUNS} done)…`); return {...r.json, model_used: r.model}; })));
   // Abstain rule 3: model flags injection or a non-English essay
   audit.abstain_rules_checked.push("model flagged injection or non-English text");
   if (audit.runs.filter(r => r.injection).length >= 2) { result.abstain = "Two of three runs found instructions aimed at the grader inside the essay. A teacher should read it."; return result; }
@@ -536,8 +536,8 @@ async function scoreEssay(qid, essay, essayId = "", onStep = () => {}) {
   if (claims.length) {
     onStep("Checking facts with web search…");
     try {
-      const fc = await askJSON(factCheckPrompt(claims), {search: true});
-      audit.fact_check = {web_search: true, ...fc};
+      const fcr = await askAI(factCheckPrompt(claims), {json: true, search: true}), fc = fcr.json;
+      audit.fact_check = {web_search: true, model_used: fcr.model, ...fc};
       checkedScore = factualScoreFromChecks(fc.claims || []);
     } catch (e) { audit.fact_check = {error: String(e.message || e)}; }
   }
