@@ -469,12 +469,35 @@ function factualScoreFromChecks(checks) {
 // 4. SCORING ONE ESSAY  (3 runs + fact check + checks + abstain rules)
 // ================================================================
 // All AI calls go through our own server function (api/llm.js), which holds the API key.
+// Google's free tier allows about 15 requests a minute. Pace requests under that, and if Google
+// still says "quota exceeded … retry in 33s", wait that long and try again instead of failing.
+const PER_MINUTE = 12, sent = [];
+let onWait = () => {};                                     // the page shows "waiting…" messages through this
+const pause = ms => new Promise(r => setTimeout(r, ms));
+async function slot() {
+  for (;;) {
+    const now = Date.now();
+    while (sent.length && now - sent[0] > 60000) sent.shift();
+    if (sent.length < PER_MINUTE) { sent.push(now); return; }
+    const ms = 60000 - (now - sent[0]) + 250;
+    onWait(`Pacing requests to stay within Google's free limit (${Math.ceil(ms / 1000)}s)…`);
+    await pause(ms);
+  }
+}
 async function askAI(prompt, {json = false, search = false} = {}) {
-  const r = await fetch("/api/llm", {method: "POST", headers: {"Content-Type": "application/json"},
-                                     body: JSON.stringify({prompt, json, search})});
-  const data = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(data.error || `Server error ${r.status}`);
-  return data;                      // {text, json?, model, searched}
+  for (let attempt = 0; ; attempt++) {
+    await slot();
+    const r = await fetch("/api/llm", {method: "POST", headers: {"Content-Type": "application/json"},
+                                       body: JSON.stringify({prompt, json, search})});
+    const data = await r.json().catch(() => ({}));
+    if (r.ok) return data;                 // {text, json?, model, searched}
+    const msg = data.error || `Server error ${r.status}`;
+    const limited = /quota|rate.?limit|high demand|overloaded|unavailable|timed out|resource.?exhausted/i.test(msg) || r.status === 504;
+    if (!limited || attempt >= 5 || /per day|daily/i.test(msg)) throw new Error(msg);
+    const secs = Math.min(65, Math.ceil(+(msg.match(/retry in ([\d.]+)s/i)?.[1] || 20)) + 2);
+    onWait(`Google's free limit reached. Waiting ${secs}s, then carrying on automatically…`);
+    await pause(secs * 1000);
+  }
 }
 const askJSON = async (prompt, opts = {}) => (await askAI(prompt, {...opts, json: true})).json;
 const askText = async (prompt) => (await askAI(prompt)).text;
@@ -769,7 +792,9 @@ $("go").addEventListener("click", async () => {
   b.disabled = true; b.innerHTML = `<span class="spin" aria-hidden="true"></span>Marking…`;
   $("sheet").innerHTML = `<div class="sheet-in progress"><span class="spin" aria-hidden="true"></span><div><span id="prog">Starting…</span><small>The three markings run at the same time, then its facts are checked online. This takes about a minute.</small></div></div>`;
   try {
+    onWait = m => { if ($("prog")) $("prog").textContent = m; };
     last = await scoreEssay($("q").value, essay, "", s => { $("prog").textContent = s; });
+    onWait = () => {};
     last.essay = essay; last.question = $("q").value; focused = null; render(last);
     if ($("page").getBoundingClientRect().top < 0) $("page").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
   } catch (e) {
@@ -794,26 +819,35 @@ function drawBatch() {
     batchResults.map(r => `<tr><td><b>${esc(r.id)}</b></td><td>${r.q}</td><td>${r.res.audit.word_count}</td>${FACTORS.map(f => cell(r, f.key)).join("")}<td class="mute">${esc(r.res.abstain || "")}</td></tr>`).join("") + "</tbody>";
 }
 $("go-batch").addEventListener("click", async () => {
-  const list = parseBatch($("batch").value); batchResults = [];
+  // Keep essays already marked (same name and text), so pressing again carries on where it stopped
+  const kept = new Map(batchResults.map(r => [r.id + "|" + r.text, r]));
+  const all = parseBatch($("batch").value);
+  const list = all.filter(e => !kept.has(e.id + "|" + e.text));
+  batchResults = all.map(e => kept.get(e.id + "|" + e.text)).filter(Boolean); drawBatch();
+  if (all.length && !list.length) { $("bstatus").textContent = `All ${all.length} essays are already marked.`; return; }
   if (!list.length) { $("bstatus").textContent = "No essays found. Start each one with a line like E1 Q2."; return; }
   $("go-batch").disabled = true;
   // Mark 3 essays at a time; results keep the class order
-  const PARALLEL = 3; let next = 0, failed = null; const out = new Array(list.length);
+  const PARALLEL = 2; let next = 0, failed = null; const out = new Array(list.length);
+  onWait = m => { $("bstatus").textContent = m; };
   const worker = async () => {
     while (next < list.length && !failed) {
       const i = next++, e = list[i];
       try {
         out[i] = {...e, res: await scoreEssay(e.q, e.text, e.id, () => {})};
-        batchResults = out.filter(Boolean); drawBatch();
-        $("bstatus").textContent = `Marked ${batchResults.length} of ${list.length} essays…`;
+        const order = new Map(all.map((x, k) => [x.id + "|" + x.text, k]));
+        batchResults = [...batchResults.filter(r => !out.includes(r)), out[i]].sort((x, y) => order.get(x.id + "|" + x.text) - order.get(y.id + "|" + y.text));
+        drawBatch();
+        $("bstatus").textContent = `Marked ${batchResults.length} of ${all.length} essays…`;
       } catch (err) { failed = `Stopped at ${e.id}: ${err.message || err}`; }
     }
   };
   $("bstatus").textContent = `Marking ${list.length} essays, ${PARALLEL} at a time…`;
   await Promise.all(Array.from({length: PARALLEL}, worker));
-  if (failed) $("bstatus").textContent = failed + ` (${batchResults.length} marked; press Mark all essays to try again)`;
+  onWait = () => {};
+  if (failed) $("bstatus").textContent = failed + ` (${batchResults.length} of ${all.length} marked. Press Mark all essays to carry on from here.)`;
   $("go-batch").disabled = false; $("export-batch").disabled = !batchResults.length; $("cf-study").disabled = !batchResults.length;
-  if (batchResults.length === list.length) $("bstatus").textContent = `Marked all ${list.length} essays.`;
+  if (batchResults.length === all.length) $("bstatus").textContent = `Marked all ${all.length} essays.`;
 });
 $("export-batch").addEventListener("click", () => {
   save("ai_scores.csv", CSV_HEAD.join(",") + "\n" + batchResults.map(r => csvRow(r.id, r.q, r.res)).join("\n"));
