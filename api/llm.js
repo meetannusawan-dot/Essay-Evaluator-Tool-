@@ -24,8 +24,8 @@ async function callGemini(prompt, json, search) {
   const body = {contents: [{role: "user", parts: [{text: prompt}]}], generationConfig: {temperature: 0.3}};
   if (search) body.tools = [{google_search: {}}];                         // web search for fact checks
   else if (json) body.generationConfig.responseMimeType = "application/json";
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
-    {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+    {method: "POST", headers: {"Content-Type": "application/json", "x-goog-api-key": key}, body: JSON.stringify(body)});
   const data = await r.json();
   if (!r.ok) throw new Error(data.error?.message || `Gemini error ${r.status}`);
   const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
@@ -62,6 +62,17 @@ function mockReply(prompt, json) {
 }
 
 export default async function handler(req, res) {
+  // Open /api/llm in a browser to check the server's setup. Shows only the key's first 4 characters and length.
+  if (req.method === "GET") {
+    const key = (process.env.GEMINI_API_KEY || "").trim().replace(/^["']|["']$/g, "");
+    let google = "not tested";
+    if (key) {
+      const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1", {headers: {"x-goog-api-key": key}});
+      google = r.ok ? "key accepted" : `rejected: ${(await r.json()).error?.message || r.status}`;
+    }
+    return res.status(200).json({provider: PROVIDER, model: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+      key_set: !!key, key_starts_with: key.slice(0, 4), key_length: key.length, google});
+  }
   if (req.method !== "POST") return res.status(405).json({error: "Use POST"});
   try {
     const {prompt, json = false, search = false} = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
